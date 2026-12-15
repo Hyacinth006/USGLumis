@@ -1,0 +1,974 @@
+{
+  "FP": {
+    "selection": {
+      "score": "compactness",
+      "aurc": {
+        "compactness": 0.143935980486876,
+        "fg_mean_prob": 0.1496255343502363,
+        "lcc_ratio": 0.22752803286469014,
+        "negative_entropy": 0.16549969775260193,
+        "flip_dice": 0.170262187972076,
+        "full": 0.14790695380779245,
+        "no_flip": 0.14566093752524129
+      }
+    },
+    "n_selection": 72,
+    "train_frames": 398,
+    "stability_100": {
+      "full": 74,
+      "compactness": 11,
+      "no_flip": 8,
+      "flip_dice": 5,
+      "negative_entropy": 1,
+      "fg_mean_prob": 1
+    },
+    "fixed": {
+      "score": "full",
+      "test_auc": 0.93444,
+      "0.05": {
+        "policy": {
+          "pipeline": "hc18-v1/FP/fixed/full/dice85",
+          "target": 0.05,
+          "confidence": 0.95,
+          "threshold": null,
+          "status": "review_all",
+          "checks": [
+            {
+              "threshold": 0.88,
+              "kept": 74,
+              "failures": 1,
+              "upper": 0.06250722658547939
+            }
+          ],
+          "groups": 218,
+          "grid": [
+            0.88,
+            0.87,
+            0.86,
+            0.85,
+            0.84,
+            0.83,
+            0.82,
+            0.81,
+            0.8
+          ]
+        },
+        "all": {
+          "n": 880,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        },
+        "representatives": {
+          "n": 458,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        }
+      },
+      "0.1": {
+        "policy": {
+          "pipeline": "hc18-v1/FP/fixed/full/dice85",
+          "target": 0.1,
+          "confidence": 0.95,
+          "threshold": 0.86,
+          "status": "supported",
+          "checks": [
+            {
+              "threshold": 0.88,
+              "kept": 74,
+              "failures": 1,
+              "upper": 0.06250722658547939
+            },
+            {
+              "threshold": 0.87,
+              "kept": 87,
+              "failures": 2,
+              "upper": 0.07059938101580572
+            },
+            {
+              "threshold": 0.86,
+              "kept": 103,
+              "failures": 4,
+              "upper": 0.08666390801175156
+            },
+            {
+              "threshold": 0.85,
+              "kept": 118,
+              "failures": 12,
+              "upper": 0.15955712222189844
+            }
+          ],
+          "groups": 218,
+          "grid": [
+            0.88,
+            0.87,
+            0.86,
+            0.85,
+            0.84,
+            0.83,
+            0.82,
+            0.81,
+            0.8
+          ]
+        },
+        "all": {
+          "n": 880,
+          "kept": 431,
+          "failures": 34,
+          "risk": 0.07888631090487239,
+          "coverage": 0.48977272727272725
+        },
+        "representatives": {
+          "n": 458,
+          "kept": 237,
+          "failures": 18,
+          "risk": 0.0759493670886076,
+          "coverage": 0.517467248908297
+        }
+      },
+      "0.2": {
+        "policy": {
+          "pipeline": "hc18-v1/FP/fixed/full/dice85",
+          "target": 0.2,
+          "confidence": 0.95,
+          "threshold": 0.84,
+          "status": "supported",
+          "checks": [
+            {
+              "threshold": 0.88,
+              "kept": 74,
+              "failures": 1,
+              "upper": 0.06250722658547939
+            },
+            {
+              "threshold": 0.87,
+              "kept": 87,
+              "failures": 2,
+              "upper": 0.07059938101580572
+            },
+            {
+              "threshold": 0.86,
+              "kept": 103,
+              "failures": 4,
+              "upper": 0.08666390801175156
+            },
+            {
+              "threshold": 0.85,
+              "kept": 118,
+              "failures": 12,
+              "upper": 0.15955712222189844
+            },
+            {
+              "threshold": 0.84,
+              "kept": 129,
+              "failures": 18,
+              "upper": 0.19986482297319122
+            },
+            {
+              "threshold": 0.83,
+              "kept": 139,
+              "failures": 25,
+              "upper": 0.24204911165874013
+            }
+          ],
+          "groups": 218,
+          "grid": [
+            0.88,
+            0.87,
+            0.86,
+            0.85,
+            0.84,
+            0.83,
+            0.82,
+            0.81,
+            0.8
+          ]
+        },
+        "all": {
+          "n": 880,
+          "kept": 550,
+          "failures": 91,
+          "risk": 0.16545454545454547,
+          "coverage": 0.625
+        },
+        "representatives": {
+          "n": 458,
+          "kept": 301,
+          "failures": 46,
+          "risk": 0.15282392026578073,
+          "coverage": 0.6572052401746725
+        }
+      }
+    },
+    "auto": {
+      "score": "compactness",
+      "test_auc": 0.90666,
+      "0.05": {
+        "policy": {
+          "pipeline": "hc18-v1/FP/auto/compactness/dice85",
+          "target": 0.05,
+          "confidence": 0.95,
+          "threshold": null,
+          "status": "review_all",
+          "checks": [
+            {
+              "threshold": 0.28488600000000003,
+              "kept": 73,
+              "failures": 11,
+              "upper": 0.23707245643313546
+            }
+          ],
+          "groups": 146,
+          "grid": [
+            0.28488600000000003,
+            0.23974,
+            0.19849000000000003,
+            0.161793,
+            0.132502,
+            0.104868
+          ]
+        },
+        "all": {
+          "n": 880,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        },
+        "representatives": {
+          "n": 458,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        }
+      },
+      "0.1": {
+        "policy": {
+          "pipeline": "hc18-v1/FP/auto/compactness/dice85",
+          "target": 0.1,
+          "confidence": 0.95,
+          "threshold": null,
+          "status": "review_all",
+          "checks": [
+            {
+              "threshold": 0.28488600000000003,
+              "kept": 73,
+              "failures": 11,
+              "upper": 0.23707245643313546
+            }
+          ],
+          "groups": 146,
+          "grid": [
+            0.28488600000000003,
+            0.23974,
+            0.19849000000000003,
+            0.161793,
+            0.132502,
+            0.104868
+          ]
+        },
+        "all": {
+          "n": 880,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        },
+        "representatives": {
+          "n": 458,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        }
+      },
+      "0.2": {
+        "policy": {
+          "pipeline": "hc18-v1/FP/auto/compactness/dice85",
+          "target": 0.2,
+          "confidence": 0.95,
+          "threshold": null,
+          "status": "review_all",
+          "checks": [
+            {
+              "threshold": 0.28488600000000003,
+              "kept": 73,
+              "failures": 11,
+              "upper": 0.23707245643313546
+            }
+          ],
+          "groups": 146,
+          "grid": [
+            0.28488600000000003,
+            0.23974,
+            0.19849000000000003,
+            0.161793,
+            0.132502,
+            0.104868
+          ]
+        },
+        "all": {
+          "n": 880,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        },
+        "representatives": {
+          "n": 458,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        }
+      }
+    },
+    "matched_full": {
+      "score": "full",
+      "test_auc": 0.93444,
+      "0.05": {
+        "policy": {
+          "pipeline": "hc18-v1/FP/matched_full/full/dice85",
+          "target": 0.05,
+          "confidence": 0.95,
+          "threshold": null,
+          "status": "review_all",
+          "checks": [
+            {
+              "threshold": 0.8670809861825391,
+              "kept": 62,
+              "failures": 2,
+              "upper": 0.09808368159210062
+            }
+          ],
+          "groups": 146,
+          "grid": [
+            0.8670809861825391,
+            0.8482882142132118,
+            0.8379846466180835,
+            0.8176140158419875,
+            0.7852153802742537,
+            0.7571330131251229
+          ]
+        },
+        "all": {
+          "n": 880,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        },
+        "representatives": {
+          "n": 458,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        }
+      },
+      "0.1": {
+        "policy": {
+          "pipeline": "hc18-v1/FP/matched_full/full/dice85",
+          "target": 0.1,
+          "confidence": 0.95,
+          "threshold": 0.8670809861825391,
+          "status": "supported",
+          "checks": [
+            {
+              "threshold": 0.8670809861825391,
+              "kept": 62,
+              "failures": 2,
+              "upper": 0.09808368159210062
+            },
+            {
+              "threshold": 0.8482882142132118,
+              "kept": 83,
+              "failures": 9,
+              "upper": 0.18159050300690116
+            }
+          ],
+          "groups": 146,
+          "grid": [
+            0.8670809861825391,
+            0.8482882142132118,
+            0.8379846466180835,
+            0.8176140158419875,
+            0.7852153802742537,
+            0.7571330131251229
+          ]
+        },
+        "all": {
+          "n": 880,
+          "kept": 382,
+          "failures": 18,
+          "risk": 0.04712041884816754,
+          "coverage": 0.4340909090909091
+        },
+        "representatives": {
+          "n": 458,
+          "kept": 209,
+          "failures": 8,
+          "risk": 0.03827751196172249,
+          "coverage": 0.45633187772925765
+        }
+      },
+      "0.2": {
+        "policy": {
+          "pipeline": "hc18-v1/FP/matched_full/full/dice85",
+          "target": 0.2,
+          "confidence": 0.95,
+          "threshold": 0.8379846466180835,
+          "status": "supported",
+          "checks": [
+            {
+              "threshold": 0.8670809861825391,
+              "kept": 62,
+              "failures": 2,
+              "upper": 0.09808368159210062
+            },
+            {
+              "threshold": 0.8482882142132118,
+              "kept": 83,
+              "failures": 9,
+              "upper": 0.18159050300690116
+            },
+            {
+              "threshold": 0.8379846466180835,
+              "kept": 87,
+              "failures": 10,
+              "upper": 0.18716625699756767
+            },
+            {
+              "threshold": 0.8176140158419875,
+              "kept": 106,
+              "failures": 24,
+              "upper": 0.3033867404366053
+            }
+          ],
+          "groups": 146,
+          "grid": [
+            0.8670809861825391,
+            0.8482882142132118,
+            0.8379846466180835,
+            0.8176140158419875,
+            0.7852153802742537,
+            0.7571330131251229
+          ]
+        },
+        "all": {
+          "n": 880,
+          "kept": 558,
+          "failures": 96,
+          "risk": 0.17204301075268819,
+          "coverage": 0.634090909090909
+        },
+        "representatives": {
+          "n": 458,
+          "kept": 303,
+          "failures": 47,
+          "risk": 0.1551155115511551,
+          "coverage": 0.6615720524017468
+        }
+      }
+    }
+  },
+  "UCL": {
+    "selection": {
+      "score": "flip_dice",
+      "aurc": {
+        "compactness": 0.32400793650793647,
+        "fg_mean_prob": 0.10817460317460317,
+        "lcc_ratio": 0.27535714285714286,
+        "negative_entropy": 0.12246031746031745,
+        "flip_dice": 0.06472222222222221,
+        "full": 0.10261904761904761,
+        "no_flip": 0.15357142857142858
+      }
+    },
+    "n_selection": 10,
+    "train_frames": 101,
+    "stability_100": {
+      "flip_dice": 42,
+      "full": 8,
+      "negative_entropy": 5,
+      "compactness": 25,
+      "fg_mean_prob": 19,
+      "no_flip": 1
+    },
+    "fixed": {
+      "score": "full",
+      "test_auc": 0.90909,
+      "0.05": {
+        "policy": {
+          "pipeline": "hc18-v1/UCL/fixed/full/dice85",
+          "target": 0.05,
+          "confidence": 0.95,
+          "threshold": null,
+          "status": "review_all",
+          "checks": [
+            {
+              "threshold": 0.88,
+              "kept": 8,
+              "failures": 0,
+              "upper": 0.3123439780663678
+            }
+          ],
+          "groups": 31,
+          "grid": [
+            0.88,
+            0.87,
+            0.86,
+            0.85,
+            0.84,
+            0.83,
+            0.82,
+            0.81,
+            0.8
+          ]
+        },
+        "all": {
+          "n": 49,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        },
+        "representatives": {
+          "n": 16,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        }
+      },
+      "0.1": {
+        "policy": {
+          "pipeline": "hc18-v1/UCL/fixed/full/dice85",
+          "target": 0.1,
+          "confidence": 0.95,
+          "threshold": null,
+          "status": "review_all",
+          "checks": [
+            {
+              "threshold": 0.88,
+              "kept": 8,
+              "failures": 0,
+              "upper": 0.3123439780663678
+            }
+          ],
+          "groups": 31,
+          "grid": [
+            0.88,
+            0.87,
+            0.86,
+            0.85,
+            0.84,
+            0.83,
+            0.82,
+            0.81,
+            0.8
+          ]
+        },
+        "all": {
+          "n": 49,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        },
+        "representatives": {
+          "n": 16,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        }
+      },
+      "0.2": {
+        "policy": {
+          "pipeline": "hc18-v1/UCL/fixed/full/dice85",
+          "target": 0.2,
+          "confidence": 0.95,
+          "threshold": null,
+          "status": "review_all",
+          "checks": [
+            {
+              "threshold": 0.88,
+              "kept": 8,
+              "failures": 0,
+              "upper": 0.3123439780663678
+            }
+          ],
+          "groups": 31,
+          "grid": [
+            0.88,
+            0.87,
+            0.86,
+            0.85,
+            0.84,
+            0.83,
+            0.82,
+            0.81,
+            0.8
+          ]
+        },
+        "all": {
+          "n": 49,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        },
+        "representatives": {
+          "n": 16,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        }
+      }
+    },
+    "auto": {
+      "score": "flip_dice",
+      "test_auc": 0.88636,
+      "0.05": {
+        "policy": {
+          "pipeline": "hc18-v1/UCL/auto/flip_dice/dice85",
+          "target": 0.05,
+          "confidence": 0.95,
+          "threshold": null,
+          "status": "review_all",
+          "checks": [
+            {
+              "threshold": 0.868964,
+              "kept": 6,
+              "failures": 0,
+              "upper": 0.3930377689970827
+            }
+          ],
+          "groups": 21,
+          "grid": [
+            0.868964,
+            0.8581099999999999,
+            0.833428,
+            0.784222,
+            0.742376,
+            0.707146
+          ]
+        },
+        "all": {
+          "n": 49,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        },
+        "representatives": {
+          "n": 16,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        }
+      },
+      "0.1": {
+        "policy": {
+          "pipeline": "hc18-v1/UCL/auto/flip_dice/dice85",
+          "target": 0.1,
+          "confidence": 0.95,
+          "threshold": null,
+          "status": "review_all",
+          "checks": [
+            {
+              "threshold": 0.868964,
+              "kept": 6,
+              "failures": 0,
+              "upper": 0.3930377689970827
+            }
+          ],
+          "groups": 21,
+          "grid": [
+            0.868964,
+            0.8581099999999999,
+            0.833428,
+            0.784222,
+            0.742376,
+            0.707146
+          ]
+        },
+        "all": {
+          "n": 49,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        },
+        "representatives": {
+          "n": 16,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        }
+      },
+      "0.2": {
+        "policy": {
+          "pipeline": "hc18-v1/UCL/auto/flip_dice/dice85",
+          "target": 0.2,
+          "confidence": 0.95,
+          "threshold": null,
+          "status": "review_all",
+          "checks": [
+            {
+              "threshold": 0.868964,
+              "kept": 6,
+              "failures": 0,
+              "upper": 0.3930377689970827
+            }
+          ],
+          "groups": 21,
+          "grid": [
+            0.868964,
+            0.8581099999999999,
+            0.833428,
+            0.784222,
+            0.742376,
+            0.707146
+          ]
+        },
+        "all": {
+          "n": 49,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        },
+        "representatives": {
+          "n": 16,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        }
+      }
+    },
+    "matched_full": {
+      "score": "full",
+      "test_auc": 0.90909,
+      "0.05": {
+        "policy": {
+          "pipeline": "hc18-v1/UCL/matched_full/full/dice85",
+          "target": 0.05,
+          "confidence": 0.95,
+          "threshold": null,
+          "status": "review_all",
+          "checks": [
+            {
+              "threshold": 0.8777732230099178,
+              "kept": 4,
+              "failures": 0,
+              "upper": 0.527129195498412
+            }
+          ],
+          "groups": 21,
+          "grid": [
+            0.8777732230099178,
+            0.8577241849380434,
+            0.8445176410646763,
+            0.8302121652106516,
+            0.8076031355259351,
+            0.8057585808824206
+          ]
+        },
+        "all": {
+          "n": 49,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        },
+        "representatives": {
+          "n": 16,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        }
+      },
+      "0.1": {
+        "policy": {
+          "pipeline": "hc18-v1/UCL/matched_full/full/dice85",
+          "target": 0.1,
+          "confidence": 0.95,
+          "threshold": null,
+          "status": "review_all",
+          "checks": [
+            {
+              "threshold": 0.8777732230099178,
+              "kept": 4,
+              "failures": 0,
+              "upper": 0.527129195498412
+            }
+          ],
+          "groups": 21,
+          "grid": [
+            0.8777732230099178,
+            0.8577241849380434,
+            0.8445176410646763,
+            0.8302121652106516,
+            0.8076031355259351,
+            0.8057585808824206
+          ]
+        },
+        "all": {
+          "n": 49,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        },
+        "representatives": {
+          "n": 16,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        }
+      },
+      "0.2": {
+        "policy": {
+          "pipeline": "hc18-v1/UCL/matched_full/full/dice85",
+          "target": 0.2,
+          "confidence": 0.95,
+          "threshold": null,
+          "status": "review_all",
+          "checks": [
+            {
+              "threshold": 0.8777732230099178,
+              "kept": 4,
+              "failures": 0,
+              "upper": 0.527129195498412
+            }
+          ],
+          "groups": 21,
+          "grid": [
+            0.8777732230099178,
+            0.8577241849380434,
+            0.8445176410646763,
+            0.8302121652106516,
+            0.8076031355259351,
+            0.8057585808824206
+          ]
+        },
+        "all": {
+          "n": 49,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        },
+        "representatives": {
+          "n": 16,
+          "kept": 0,
+          "failures": 0,
+          "risk": null,
+          "coverage": 0.0
+        }
+      }
+    }
+  },
+  "hip_folds": {
+    "hip": [
+      {
+        "status": "selected",
+        "score": "fg_mean_prob",
+        "n": 4,
+        "bad": 4,
+        "auc": null
+      },
+      {
+        "status": "selected",
+        "score": "fg_mean_prob",
+        "n": 8,
+        "bad": 1,
+        "auc": 1.0
+      },
+      {
+        "status": "selected",
+        "score": "fg_mean_prob",
+        "n": 19,
+        "bad": 0,
+        "auc": null
+      },
+      {
+        "status": "selected",
+        "score": "fg_mean_prob",
+        "n": 24,
+        "bad": 0,
+        "auc": null
+      }
+    ],
+    "ultrasam": [
+      {
+        "status": "insufficient_classes",
+        "n": 4,
+        "bad": 2
+      },
+      {
+        "status": "selected",
+        "score": "compactness",
+        "n": 8,
+        "bad": 0,
+        "auc": null
+      },
+      {
+        "status": "selected",
+        "score": "compactness",
+        "n": 19,
+        "bad": 0,
+        "auc": null
+      },
+      {
+        "status": "selected",
+        "score": "compactness",
+        "n": 24,
+        "bad": 0,
+        "auc": null
+      }
+    ],
+    "medsam": [
+      {
+        "status": "selected",
+        "score": "compactness",
+        "n": 4,
+        "bad": 4,
+        "auc": null
+      },
+      {
+        "status": "selected",
+        "score": "compactness",
+        "n": 8,
+        "bad": 2,
+        "auc": 1.0
+      },
+      {
+        "status": "selected",
+        "score": "compactness",
+        "n": 19,
+        "bad": 4,
+        "auc": 0.63333
+      },
+      {
+        "status": "selected",
+        "score": "fg_mean_prob",
+        "n": 24,
+        "bad": 24,
+        "auc": null
+      }
+    ]
+  }
+}

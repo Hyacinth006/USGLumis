@@ -1,0 +1,6587 @@
+{
+  "FP": {
+    "n": 880,
+    "failures": 378,
+    "cutoff": 0.85,
+    "methods": {
+      "gate": {
+        "auc": 0.93444,
+        "delta": 0.0,
+        "aurc": 0.13924,
+        "distinct": 847,
+        "points": {
+          "5": {
+            "kept": 44,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95051,
+            "ape": 3.10278
+          },
+          "10": {
+            "kept": 88,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.94498,
+            "ape": 3.1665
+          },
+          "15": {
+            "kept": 132,
+            "expected_failures": 1.0,
+            "risk": 0.00758,
+            "dice": 0.93984,
+            "ape": 3.25871
+          },
+          "20": {
+            "kept": 176,
+            "expected_failures": 2.0,
+            "risk": 0.01136,
+            "dice": 0.93393,
+            "ape": 3.30868
+          },
+          "25": {
+            "kept": 220,
+            "expected_failures": 2.0,
+            "risk": 0.00909,
+            "dice": 0.93031,
+            "ape": 3.42803
+          },
+          "30": {
+            "kept": 264,
+            "expected_failures": 3.0,
+            "risk": 0.01136,
+            "dice": 0.92613,
+            "ape": 3.44729
+          },
+          "35": {
+            "kept": 308,
+            "expected_failures": 6.0,
+            "risk": 0.01948,
+            "dice": 0.92148,
+            "ape": 3.44381
+          },
+          "40": {
+            "kept": 352,
+            "expected_failures": 13.0,
+            "risk": 0.03693,
+            "dice": 0.91656,
+            "ape": 3.6065
+          },
+          "45": {
+            "kept": 396,
+            "expected_failures": 21.0,
+            "risk": 0.05303,
+            "dice": 0.91222,
+            "ape": 3.81053
+          },
+          "50": {
+            "kept": 440,
+            "expected_failures": 38.0,
+            "risk": 0.08636,
+            "dice": 0.90703,
+            "ape": 3.88008
+          },
+          "55": {
+            "kept": 484,
+            "expected_failures": 57.0,
+            "risk": 0.11777,
+            "dice": 0.90186,
+            "ape": 3.95256
+          },
+          "60": {
+            "kept": 528,
+            "expected_failures": 80.0,
+            "risk": 0.15152,
+            "dice": 0.89686,
+            "ape": 4.03134
+          },
+          "65": {
+            "kept": 572,
+            "expected_failures": 109.0,
+            "risk": 0.19056,
+            "dice": 0.89133,
+            "ape": 4.17818
+          },
+          "70": {
+            "kept": 616,
+            "expected_failures": 140.0,
+            "risk": 0.22727,
+            "dice": 0.88662,
+            "ape": 4.17408
+          },
+          "75": {
+            "kept": 660,
+            "expected_failures": 171.0,
+            "risk": 0.25909,
+            "dice": 0.88179,
+            "ape": 4.30224
+          },
+          "80": {
+            "kept": 704,
+            "expected_failures": 207.0,
+            "risk": 0.29403,
+            "dice": 0.87675,
+            "ape": 4.43706
+          },
+          "85": {
+            "kept": 748,
+            "expected_failures": 249.0,
+            "risk": 0.33289,
+            "dice": 0.8698,
+            "ape": 4.6242
+          },
+          "90": {
+            "kept": 792,
+            "expected_failures": 291.0,
+            "risk": 0.36742,
+            "dice": 0.8621,
+            "ape": 4.82506
+          },
+          "95": {
+            "kept": 836,
+            "expected_failures": 334.0,
+            "risk": 0.39952,
+            "dice": 0.85181,
+            "ape": 5.24864
+          },
+          "100": {
+            "kept": 880,
+            "expected_failures": 378.0,
+            "risk": 0.42955,
+            "dice": 0.83228,
+            "ape": 6.28406
+          }
+        },
+        "auc_ci": [
+          0.91757,
+          0.95092
+        ],
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "draws": 2000
+      },
+      "compactness": {
+        "auc": 0.90666,
+        "delta": 0.02778,
+        "aurc": 0.15779,
+        "distinct": 843,
+        "points": {
+          "5": {
+            "kept": 44,
+            "expected_failures": 1.0,
+            "risk": 0.02273,
+            "dice": 0.94038,
+            "ape": 3.64976
+          },
+          "10": {
+            "kept": 88,
+            "expected_failures": 2.0,
+            "risk": 0.02273,
+            "dice": 0.9359,
+            "ape": 3.77315
+          },
+          "15": {
+            "kept": 132,
+            "expected_failures": 3.0,
+            "risk": 0.02273,
+            "dice": 0.93495,
+            "ape": 3.58298
+          },
+          "20": {
+            "kept": 176,
+            "expected_failures": 5.0,
+            "risk": 0.02841,
+            "dice": 0.92981,
+            "ape": 3.64809
+          },
+          "25": {
+            "kept": 220,
+            "expected_failures": 9.0,
+            "risk": 0.04091,
+            "dice": 0.9249,
+            "ape": 3.89726
+          },
+          "30": {
+            "kept": 264,
+            "expected_failures": 14.0,
+            "risk": 0.05303,
+            "dice": 0.92071,
+            "ape": 3.85975
+          },
+          "35": {
+            "kept": 308,
+            "expected_failures": 20.0,
+            "risk": 0.06494,
+            "dice": 0.91507,
+            "ape": 3.9985
+          },
+          "40": {
+            "kept": 352,
+            "expected_failures": 27.0,
+            "risk": 0.0767,
+            "dice": 0.91039,
+            "ape": 4.18719
+          },
+          "45": {
+            "kept": 396,
+            "expected_failures": 35.0,
+            "risk": 0.08838,
+            "dice": 0.90418,
+            "ape": 4.45831
+          },
+          "50": {
+            "kept": 440,
+            "expected_failures": 49.0,
+            "risk": 0.11136,
+            "dice": 0.89858,
+            "ape": 4.67055
+          },
+          "55": {
+            "kept": 484,
+            "expected_failures": 69.0,
+            "risk": 0.14256,
+            "dice": 0.89208,
+            "ape": 4.96624
+          },
+          "60": {
+            "kept": 528,
+            "expected_failures": 92.0,
+            "risk": 0.17424,
+            "dice": 0.88727,
+            "ape": 5.00697
+          },
+          "65": {
+            "kept": 572,
+            "expected_failures": 119.0,
+            "risk": 0.20804,
+            "dice": 0.88204,
+            "ape": 5.15845
+          },
+          "70": {
+            "kept": 616,
+            "expected_failures": 140.0,
+            "risk": 0.22727,
+            "dice": 0.87858,
+            "ape": 5.22185
+          },
+          "75": {
+            "kept": 660,
+            "expected_failures": 173.0,
+            "risk": 0.26212,
+            "dice": 0.87204,
+            "ape": 5.3584
+          },
+          "80": {
+            "kept": 704,
+            "expected_failures": 209.0,
+            "risk": 0.29688,
+            "dice": 0.86497,
+            "ape": 5.48611
+          },
+          "85": {
+            "kept": 748,
+            "expected_failures": 250.0,
+            "risk": 0.33422,
+            "dice": 0.85539,
+            "ape": 5.81601
+          },
+          "90": {
+            "kept": 792,
+            "expected_failures": 290.0,
+            "risk": 0.36616,
+            "dice": 0.84948,
+            "ape": 5.89973
+          },
+          "95": {
+            "kept": 836,
+            "expected_failures": 334.0,
+            "risk": 0.39952,
+            "dice": 0.84062,
+            "ape": 6.10576
+          },
+          "100": {
+            "kept": 880,
+            "expected_failures": 378.0,
+            "risk": 0.42955,
+            "dice": 0.83228,
+            "ape": 6.28406
+          }
+        },
+        "auc_ci": [
+          0.88559,
+          0.92548
+        ],
+        "delta_ci": [
+          0.01134,
+          0.04588
+        ],
+        "draws": 2000
+      },
+      "entropy": {
+        "auc": 0.89973,
+        "delta": 0.03471,
+        "aurc": 0.15749,
+        "distinct": 843,
+        "points": {
+          "5": {
+            "kept": 44,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95209,
+            "ape": 2.9101
+          },
+          "10": {
+            "kept": 88,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.94202,
+            "ape": 3.41104
+          },
+          "15": {
+            "kept": 132,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9361,
+            "ape": 3.4513
+          },
+          "20": {
+            "kept": 176,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93165,
+            "ape": 3.33927
+          },
+          "25": {
+            "kept": 220,
+            "expected_failures": 6.0,
+            "risk": 0.02727,
+            "dice": 0.92646,
+            "ape": 3.50895
+          },
+          "30": {
+            "kept": 264,
+            "expected_failures": 15.0,
+            "risk": 0.05682,
+            "dice": 0.92071,
+            "ape": 3.62253
+          },
+          "35": {
+            "kept": 308,
+            "expected_failures": 20.0,
+            "risk": 0.06494,
+            "dice": 0.91499,
+            "ape": 4.10533
+          },
+          "40": {
+            "kept": 352,
+            "expected_failures": 30.0,
+            "risk": 0.08523,
+            "dice": 0.91019,
+            "ape": 4.12109
+          },
+          "45": {
+            "kept": 396,
+            "expected_failures": 40.0,
+            "risk": 0.10101,
+            "dice": 0.90566,
+            "ape": 4.19974
+          },
+          "50": {
+            "kept": 440,
+            "expected_failures": 61.0,
+            "risk": 0.13864,
+            "dice": 0.89899,
+            "ape": 4.29013
+          },
+          "55": {
+            "kept": 484,
+            "expected_failures": 72.0,
+            "risk": 0.14876,
+            "dice": 0.8961,
+            "ape": 4.25338
+          },
+          "60": {
+            "kept": 528,
+            "expected_failures": 93.0,
+            "risk": 0.17614,
+            "dice": 0.89257,
+            "ape": 4.26224
+          },
+          "65": {
+            "kept": 572,
+            "expected_failures": 117.0,
+            "risk": 0.20455,
+            "dice": 0.88804,
+            "ape": 4.33213
+          },
+          "70": {
+            "kept": 616,
+            "expected_failures": 147.0,
+            "risk": 0.23864,
+            "dice": 0.88243,
+            "ape": 4.46347
+          },
+          "75": {
+            "kept": 660,
+            "expected_failures": 177.0,
+            "risk": 0.26818,
+            "dice": 0.87843,
+            "ape": 4.59507
+          },
+          "80": {
+            "kept": 704,
+            "expected_failures": 211.0,
+            "risk": 0.29972,
+            "dice": 0.87319,
+            "ape": 4.72559
+          },
+          "85": {
+            "kept": 748,
+            "expected_failures": 249.0,
+            "risk": 0.33289,
+            "dice": 0.86654,
+            "ape": 4.93759
+          },
+          "90": {
+            "kept": 792,
+            "expected_failures": 291.0,
+            "risk": 0.36742,
+            "dice": 0.85904,
+            "ape": 5.15254
+          },
+          "95": {
+            "kept": 836,
+            "expected_failures": 334.0,
+            "risk": 0.39952,
+            "dice": 0.84835,
+            "ape": 5.65323
+          },
+          "100": {
+            "kept": 880,
+            "expected_failures": 378.0,
+            "risk": 0.42955,
+            "dice": 0.83228,
+            "ape": 6.28406
+          }
+        },
+        "auc_ci": [
+          0.87728,
+          0.92155
+        ],
+        "delta_ci": [
+          0.02063,
+          0.04897
+        ],
+        "draws": 2000
+      },
+      "mean_prob": {
+        "auc": 0.89952,
+        "delta": 0.03492,
+        "aurc": 0.15637,
+        "distinct": 834,
+        "points": {
+          "5": {
+            "kept": 44,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9499,
+            "ape": 2.73277
+          },
+          "10": {
+            "kept": 88,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93983,
+            "ape": 3.51824
+          },
+          "15": {
+            "kept": 132,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93434,
+            "ape": 3.31809
+          },
+          "20": {
+            "kept": 176,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.92909,
+            "ape": 3.44007
+          },
+          "25": {
+            "kept": 220,
+            "expected_failures": 5.0,
+            "risk": 0.02273,
+            "dice": 0.92463,
+            "ape": 3.72377
+          },
+          "30": {
+            "kept": 264,
+            "expected_failures": 15.0,
+            "risk": 0.05682,
+            "dice": 0.91847,
+            "ape": 3.9117
+          },
+          "35": {
+            "kept": 308,
+            "expected_failures": 18.0,
+            "risk": 0.05844,
+            "dice": 0.9142,
+            "ape": 4.01183
+          },
+          "40": {
+            "kept": 352,
+            "expected_failures": 28.0,
+            "risk": 0.07955,
+            "dice": 0.90977,
+            "ape": 4.11769
+          },
+          "45": {
+            "kept": 396,
+            "expected_failures": 41.0,
+            "risk": 0.10354,
+            "dice": 0.90543,
+            "ape": 4.23023
+          },
+          "50": {
+            "kept": 440,
+            "expected_failures": 57.0,
+            "risk": 0.12955,
+            "dice": 0.90032,
+            "ape": 4.21574
+          },
+          "55": {
+            "kept": 484,
+            "expected_failures": 73.0,
+            "risk": 0.15083,
+            "dice": 0.89666,
+            "ape": 4.20311
+          },
+          "60": {
+            "kept": 528,
+            "expected_failures": 99.0,
+            "risk": 0.1875,
+            "dice": 0.89115,
+            "ape": 4.39782
+          },
+          "65": {
+            "kept": 572,
+            "expected_failures": 125.0,
+            "risk": 0.21853,
+            "dice": 0.8867,
+            "ape": 4.45247
+          },
+          "70": {
+            "kept": 616,
+            "expected_failures": 148.0,
+            "risk": 0.24026,
+            "dice": 0.8823,
+            "ape": 4.43286
+          },
+          "75": {
+            "kept": 660,
+            "expected_failures": 180.0,
+            "risk": 0.27273,
+            "dice": 0.87807,
+            "ape": 4.55788
+          },
+          "80": {
+            "kept": 704,
+            "expected_failures": 212.0,
+            "risk": 0.30114,
+            "dice": 0.87367,
+            "ape": 4.70742
+          },
+          "85": {
+            "kept": 748,
+            "expected_failures": 251.0,
+            "risk": 0.33556,
+            "dice": 0.86671,
+            "ape": 4.96169
+          },
+          "90": {
+            "kept": 792,
+            "expected_failures": 291.0,
+            "risk": 0.36742,
+            "dice": 0.8592,
+            "ape": 5.18625
+          },
+          "95": {
+            "kept": 836,
+            "expected_failures": 334.0,
+            "risk": 0.39952,
+            "dice": 0.84863,
+            "ape": 5.65198
+          },
+          "100": {
+            "kept": 880,
+            "expected_failures": 378.0,
+            "risk": 0.42955,
+            "dice": 0.83228,
+            "ape": 6.28406
+          }
+        },
+        "auc_ci": [
+          0.87693,
+          0.92065
+        ],
+        "delta_ci": [
+          0.02104,
+          0.04908
+        ],
+        "draws": 2000
+      },
+      "max_prob": {
+        "auc": 0.71375,
+        "delta": 0.22069,
+        "aurc": 0.28776,
+        "distinct": 308,
+        "points": {
+          "5": {
+            "kept": 44,
+            "expected_failures": 7.61538,
+            "risk": 0.17308,
+            "dice": 0.91051,
+            "ape": 5.52132
+          },
+          "10": {
+            "kept": 88,
+            "expected_failures": 19.0,
+            "risk": 0.21591,
+            "dice": 0.89688,
+            "ape": 5.74727
+          },
+          "15": {
+            "kept": 132,
+            "expected_failures": 30.53571,
+            "risk": 0.23133,
+            "dice": 0.89353,
+            "ape": 5.23092
+          },
+          "20": {
+            "kept": 176,
+            "expected_failures": 38.0,
+            "risk": 0.21591,
+            "dice": 0.89521,
+            "ape": 4.80298
+          },
+          "25": {
+            "kept": 220,
+            "expected_failures": 55.20833,
+            "risk": 0.25095,
+            "dice": 0.89105,
+            "ape": 4.98055
+          },
+          "30": {
+            "kept": 264,
+            "expected_failures": 67.0,
+            "risk": 0.25379,
+            "dice": 0.88787,
+            "ape": 5.32972
+          },
+          "35": {
+            "kept": 308,
+            "expected_failures": 78.4,
+            "risk": 0.25455,
+            "dice": 0.88635,
+            "ape": 5.39952
+          },
+          "40": {
+            "kept": 352,
+            "expected_failures": 89.0,
+            "risk": 0.25284,
+            "dice": 0.88563,
+            "ape": 5.31289
+          },
+          "45": {
+            "kept": 396,
+            "expected_failures": 105.0,
+            "risk": 0.26515,
+            "dice": 0.88241,
+            "ape": 5.30196
+          },
+          "50": {
+            "kept": 440,
+            "expected_failures": 121.5,
+            "risk": 0.27614,
+            "dice": 0.87934,
+            "ape": 5.30851
+          },
+          "55": {
+            "kept": 484,
+            "expected_failures": 139.0,
+            "risk": 0.28719,
+            "dice": 0.87457,
+            "ape": 5.47063
+          },
+          "60": {
+            "kept": 528,
+            "expected_failures": 157.0,
+            "risk": 0.29735,
+            "dice": 0.87106,
+            "ape": 5.45136
+          },
+          "65": {
+            "kept": 572,
+            "expected_failures": 180.5,
+            "risk": 0.31556,
+            "dice": 0.86732,
+            "ape": 5.53771
+          },
+          "70": {
+            "kept": 616,
+            "expected_failures": 201.5,
+            "risk": 0.32711,
+            "dice": 0.86385,
+            "ape": 5.50591
+          },
+          "75": {
+            "kept": 660,
+            "expected_failures": 222.0,
+            "risk": 0.33636,
+            "dice": 0.86082,
+            "ape": 5.44553
+          },
+          "80": {
+            "kept": 704,
+            "expected_failures": 247.0,
+            "risk": 0.35085,
+            "dice": 0.85688,
+            "ape": 5.52362
+          },
+          "85": {
+            "kept": 748,
+            "expected_failures": 277.0,
+            "risk": 0.37032,
+            "dice": 0.85218,
+            "ape": 5.67248
+          },
+          "90": {
+            "kept": 792,
+            "expected_failures": 303.0,
+            "risk": 0.38258,
+            "dice": 0.84812,
+            "ape": 5.80247
+          },
+          "95": {
+            "kept": 836,
+            "expected_failures": 338.0,
+            "risk": 0.40431,
+            "dice": 0.84281,
+            "ape": 5.98544
+          },
+          "100": {
+            "kept": 880,
+            "expected_failures": 378.0,
+            "risk": 0.42955,
+            "dice": 0.83228,
+            "ape": 6.28406
+          }
+        },
+        "auc_ci": [
+          0.67713,
+          0.7478
+        ],
+        "delta_ci": [
+          0.1863,
+          0.25626
+        ],
+        "draws": 2000
+      },
+      "lcc_ratio": {
+        "auc": 0.66613,
+        "delta": 0.26831,
+        "aurc": 0.31099,
+        "distinct": 814,
+        "points": {
+          "5": {
+            "kept": 44,
+            "expected_failures": 8.0,
+            "risk": 0.18182,
+            "dice": 0.88559,
+            "ape": 3.46203
+          },
+          "10": {
+            "kept": 88,
+            "expected_failures": 19.0,
+            "risk": 0.21591,
+            "dice": 0.87743,
+            "ape": 4.10535
+          },
+          "15": {
+            "kept": 132,
+            "expected_failures": 32.0,
+            "risk": 0.24242,
+            "dice": 0.87667,
+            "ape": 4.22852
+          },
+          "20": {
+            "kept": 176,
+            "expected_failures": 47.0,
+            "risk": 0.26705,
+            "dice": 0.87223,
+            "ape": 4.04411
+          },
+          "25": {
+            "kept": 220,
+            "expected_failures": 65.0,
+            "risk": 0.29545,
+            "dice": 0.87088,
+            "ape": 4.03979
+          },
+          "30": {
+            "kept": 264,
+            "expected_failures": 79.0,
+            "risk": 0.29924,
+            "dice": 0.87074,
+            "ape": 4.09945
+          },
+          "35": {
+            "kept": 308,
+            "expected_failures": 90.0,
+            "risk": 0.29221,
+            "dice": 0.87101,
+            "ape": 4.21695
+          },
+          "40": {
+            "kept": 352,
+            "expected_failures": 105.0,
+            "risk": 0.2983,
+            "dice": 0.87063,
+            "ape": 4.13189
+          },
+          "45": {
+            "kept": 396,
+            "expected_failures": 126.0,
+            "risk": 0.31818,
+            "dice": 0.86881,
+            "ape": 4.2464
+          },
+          "50": {
+            "kept": 440,
+            "expected_failures": 144.0,
+            "risk": 0.32727,
+            "dice": 0.86832,
+            "ape": 4.28725
+          },
+          "55": {
+            "kept": 484,
+            "expected_failures": 158.0,
+            "risk": 0.32645,
+            "dice": 0.8683,
+            "ape": 4.36531
+          },
+          "60": {
+            "kept": 528,
+            "expected_failures": 178.0,
+            "risk": 0.33712,
+            "dice": 0.86756,
+            "ape": 4.32308
+          },
+          "65": {
+            "kept": 572,
+            "expected_failures": 196.0,
+            "risk": 0.34266,
+            "dice": 0.86637,
+            "ape": 4.37572
+          },
+          "70": {
+            "kept": 616,
+            "expected_failures": 216.0,
+            "risk": 0.35065,
+            "dice": 0.86494,
+            "ape": 4.50533
+          },
+          "75": {
+            "kept": 660,
+            "expected_failures": 236.0,
+            "risk": 0.35758,
+            "dice": 0.86402,
+            "ape": 4.56808
+          },
+          "80": {
+            "kept": 704,
+            "expected_failures": 253.0,
+            "risk": 0.35938,
+            "dice": 0.8636,
+            "ape": 4.57667
+          },
+          "85": {
+            "kept": 748,
+            "expected_failures": 286.0,
+            "risk": 0.38235,
+            "dice": 0.85897,
+            "ape": 4.80348
+          },
+          "90": {
+            "kept": 792,
+            "expected_failures": 304.0,
+            "risk": 0.38384,
+            "dice": 0.85799,
+            "ape": 4.89082
+          },
+          "95": {
+            "kept": 836,
+            "expected_failures": 334.0,
+            "risk": 0.39952,
+            "dice": 0.85123,
+            "ape": 5.23306
+          },
+          "100": {
+            "kept": 880,
+            "expected_failures": 378.0,
+            "risk": 0.42955,
+            "dice": 0.83228,
+            "ape": 6.28406
+          }
+        },
+        "auc_ci": [
+          0.62664,
+          0.70785
+        ],
+        "delta_ci": [
+          0.22981,
+          0.30704
+        ],
+        "draws": 2000
+      },
+      "ambiguity": {
+        "auc": 0.90001,
+        "delta": 0.03443,
+        "aurc": 0.15693,
+        "distinct": 838,
+        "points": {
+          "5": {
+            "kept": 44,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.94963,
+            "ape": 2.74712
+          },
+          "10": {
+            "kept": 88,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.94104,
+            "ape": 3.27219
+          },
+          "15": {
+            "kept": 132,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93497,
+            "ape": 3.33039
+          },
+          "20": {
+            "kept": 176,
+            "expected_failures": 1.0,
+            "risk": 0.00568,
+            "dice": 0.93011,
+            "ape": 3.36575
+          },
+          "25": {
+            "kept": 220,
+            "expected_failures": 7.0,
+            "risk": 0.03182,
+            "dice": 0.92433,
+            "ape": 3.62113
+          },
+          "30": {
+            "kept": 264,
+            "expected_failures": 10.0,
+            "risk": 0.03788,
+            "dice": 0.92102,
+            "ape": 3.75202
+          },
+          "35": {
+            "kept": 308,
+            "expected_failures": 19.5,
+            "risk": 0.06331,
+            "dice": 0.91464,
+            "ape": 3.94096
+          },
+          "40": {
+            "kept": 352,
+            "expected_failures": 31.0,
+            "risk": 0.08807,
+            "dice": 0.90931,
+            "ape": 4.02599
+          },
+          "45": {
+            "kept": 396,
+            "expected_failures": 41.0,
+            "risk": 0.10354,
+            "dice": 0.90524,
+            "ape": 4.05329
+          },
+          "50": {
+            "kept": 440,
+            "expected_failures": 57.0,
+            "risk": 0.12955,
+            "dice": 0.89949,
+            "ape": 4.23365
+          },
+          "55": {
+            "kept": 484,
+            "expected_failures": 77.0,
+            "risk": 0.15909,
+            "dice": 0.89496,
+            "ape": 4.29621
+          },
+          "60": {
+            "kept": 528,
+            "expected_failures": 95.0,
+            "risk": 0.17992,
+            "dice": 0.89152,
+            "ape": 4.30272
+          },
+          "65": {
+            "kept": 572,
+            "expected_failures": 119.0,
+            "risk": 0.20804,
+            "dice": 0.8875,
+            "ape": 4.30694
+          },
+          "70": {
+            "kept": 616,
+            "expected_failures": 150.0,
+            "risk": 0.24351,
+            "dice": 0.88265,
+            "ape": 4.45741
+          },
+          "75": {
+            "kept": 660,
+            "expected_failures": 178.0,
+            "risk": 0.2697,
+            "dice": 0.87758,
+            "ape": 4.63031
+          },
+          "80": {
+            "kept": 704,
+            "expected_failures": 209.0,
+            "risk": 0.29688,
+            "dice": 0.87304,
+            "ape": 4.73812
+          },
+          "85": {
+            "kept": 748,
+            "expected_failures": 251.0,
+            "risk": 0.33556,
+            "dice": 0.8665,
+            "ape": 4.92455
+          },
+          "90": {
+            "kept": 792,
+            "expected_failures": 290.0,
+            "risk": 0.36616,
+            "dice": 0.85899,
+            "ape": 5.21813
+          },
+          "95": {
+            "kept": 836,
+            "expected_failures": 334.0,
+            "risk": 0.39952,
+            "dice": 0.84745,
+            "ape": 5.70277
+          },
+          "100": {
+            "kept": 880,
+            "expected_failures": 378.0,
+            "risk": 0.42955,
+            "dice": 0.83228,
+            "ape": 6.28406
+          }
+        },
+        "auc_ci": [
+          0.8778,
+          0.92163
+        ],
+        "delta_ci": [
+          0.02046,
+          0.04847
+        ],
+        "draws": 2000
+      },
+      "sharpness": {
+        "auc": 0.70924,
+        "delta": 0.2252,
+        "aurc": 0.28005,
+        "distinct": 848,
+        "points": {
+          "5": {
+            "kept": 44,
+            "expected_failures": 7.0,
+            "risk": 0.15909,
+            "dice": 0.89567,
+            "ape": 5.32689
+          },
+          "10": {
+            "kept": 88,
+            "expected_failures": 17.0,
+            "risk": 0.19318,
+            "dice": 0.8952,
+            "ape": 4.29798
+          },
+          "15": {
+            "kept": 132,
+            "expected_failures": 25.0,
+            "risk": 0.18939,
+            "dice": 0.88939,
+            "ape": 4.80624
+          },
+          "20": {
+            "kept": 176,
+            "expected_failures": 34.0,
+            "risk": 0.19318,
+            "dice": 0.8911,
+            "ape": 4.40776
+          },
+          "25": {
+            "kept": 220,
+            "expected_failures": 50.0,
+            "risk": 0.22727,
+            "dice": 0.88377,
+            "ape": 4.63805
+          },
+          "30": {
+            "kept": 264,
+            "expected_failures": 64.0,
+            "risk": 0.24242,
+            "dice": 0.88124,
+            "ape": 4.65305
+          },
+          "35": {
+            "kept": 308,
+            "expected_failures": 78.0,
+            "risk": 0.25325,
+            "dice": 0.87759,
+            "ape": 4.65974
+          },
+          "40": {
+            "kept": 352,
+            "expected_failures": 93.0,
+            "risk": 0.2642,
+            "dice": 0.87535,
+            "ape": 4.56109
+          },
+          "45": {
+            "kept": 396,
+            "expected_failures": 113.0,
+            "risk": 0.28535,
+            "dice": 0.86898,
+            "ape": 4.74293
+          },
+          "50": {
+            "kept": 440,
+            "expected_failures": 129.0,
+            "risk": 0.29318,
+            "dice": 0.86692,
+            "ape": 4.6993
+          },
+          "55": {
+            "kept": 484,
+            "expected_failures": 145.0,
+            "risk": 0.29959,
+            "dice": 0.86444,
+            "ape": 4.79522
+          },
+          "60": {
+            "kept": 528,
+            "expected_failures": 167.0,
+            "risk": 0.31629,
+            "dice": 0.85968,
+            "ape": 5.07992
+          },
+          "65": {
+            "kept": 572,
+            "expected_failures": 188.0,
+            "risk": 0.32867,
+            "dice": 0.85572,
+            "ape": 5.39642
+          },
+          "70": {
+            "kept": 616,
+            "expected_failures": 205.0,
+            "risk": 0.33279,
+            "dice": 0.85581,
+            "ape": 5.35415
+          },
+          "75": {
+            "kept": 660,
+            "expected_failures": 224.0,
+            "risk": 0.33939,
+            "dice": 0.85496,
+            "ape": 5.37278
+          },
+          "80": {
+            "kept": 704,
+            "expected_failures": 243.0,
+            "risk": 0.34517,
+            "dice": 0.85283,
+            "ape": 5.39293
+          },
+          "85": {
+            "kept": 748,
+            "expected_failures": 270.0,
+            "risk": 0.36096,
+            "dice": 0.84915,
+            "ape": 5.47846
+          },
+          "90": {
+            "kept": 792,
+            "expected_failures": 302.0,
+            "risk": 0.38131,
+            "dice": 0.84392,
+            "ape": 5.7077
+          },
+          "95": {
+            "kept": 836,
+            "expected_failures": 339.0,
+            "risk": 0.4055,
+            "dice": 0.83962,
+            "ape": 5.8179
+          },
+          "100": {
+            "kept": 880,
+            "expected_failures": 378.0,
+            "risk": 0.42955,
+            "dice": 0.83228,
+            "ape": 6.28406
+          }
+        },
+        "auc_ci": [
+          0.66839,
+          0.75145
+        ],
+        "delta_ci": [
+          0.1881,
+          0.26403
+        ],
+        "draws": 2000
+      },
+      "no_flip": {
+        "auc": 0.9242,
+        "delta": 0.01024,
+        "aurc": 0.14333,
+        "distinct": 848,
+        "points": {
+          "5": {
+            "kept": 44,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95257,
+            "ape": 3.18055
+          },
+          "10": {
+            "kept": 88,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.94399,
+            "ape": 3.25186
+          },
+          "15": {
+            "kept": 132,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93865,
+            "ape": 3.27572
+          },
+          "20": {
+            "kept": 176,
+            "expected_failures": 1.0,
+            "risk": 0.00568,
+            "dice": 0.93281,
+            "ape": 3.37945
+          },
+          "25": {
+            "kept": 220,
+            "expected_failures": 2.0,
+            "risk": 0.00909,
+            "dice": 0.9296,
+            "ape": 3.40972
+          },
+          "30": {
+            "kept": 264,
+            "expected_failures": 2.0,
+            "risk": 0.00758,
+            "dice": 0.92537,
+            "ape": 3.46866
+          },
+          "35": {
+            "kept": 308,
+            "expected_failures": 9.0,
+            "risk": 0.02922,
+            "dice": 0.92009,
+            "ape": 3.61668
+          },
+          "40": {
+            "kept": 352,
+            "expected_failures": 17.0,
+            "risk": 0.0483,
+            "dice": 0.91553,
+            "ape": 3.67819
+          },
+          "45": {
+            "kept": 396,
+            "expected_failures": 28.0,
+            "risk": 0.07071,
+            "dice": 0.9108,
+            "ape": 3.84257
+          },
+          "50": {
+            "kept": 440,
+            "expected_failures": 41.0,
+            "risk": 0.09318,
+            "dice": 0.9054,
+            "ape": 3.97563
+          },
+          "55": {
+            "kept": 484,
+            "expected_failures": 60.0,
+            "risk": 0.12397,
+            "dice": 0.89989,
+            "ape": 4.04742
+          },
+          "60": {
+            "kept": 528,
+            "expected_failures": 86.0,
+            "risk": 0.16288,
+            "dice": 0.89479,
+            "ape": 4.18686
+          },
+          "65": {
+            "kept": 572,
+            "expected_failures": 112.0,
+            "risk": 0.1958,
+            "dice": 0.88997,
+            "ape": 4.23601
+          },
+          "70": {
+            "kept": 616,
+            "expected_failures": 143.0,
+            "risk": 0.23214,
+            "dice": 0.88511,
+            "ape": 4.35034
+          },
+          "75": {
+            "kept": 660,
+            "expected_failures": 175.0,
+            "risk": 0.26515,
+            "dice": 0.88073,
+            "ape": 4.40862
+          },
+          "80": {
+            "kept": 704,
+            "expected_failures": 213.0,
+            "risk": 0.30256,
+            "dice": 0.87446,
+            "ape": 4.65304
+          },
+          "85": {
+            "kept": 748,
+            "expected_failures": 252.0,
+            "risk": 0.3369,
+            "dice": 0.86933,
+            "ape": 4.67682
+          },
+          "90": {
+            "kept": 792,
+            "expected_failures": 291.0,
+            "risk": 0.36742,
+            "dice": 0.862,
+            "ape": 4.80927
+          },
+          "95": {
+            "kept": 836,
+            "expected_failures": 334.0,
+            "risk": 0.39952,
+            "dice": 0.85149,
+            "ape": 5.29427
+          },
+          "100": {
+            "kept": 880,
+            "expected_failures": 378.0,
+            "risk": 0.42955,
+            "dice": 0.83228,
+            "ape": 6.28406
+          }
+        },
+        "auc_ci": [
+          0.90607,
+          0.94084
+        ],
+        "delta_ci": [
+          0.0028,
+          0.01764
+        ],
+        "draws": 2000
+      },
+      "flip": {
+        "auc": 0.8896,
+        "delta": 0.04484,
+        "aurc": 0.16136,
+        "distinct": 834,
+        "points": {
+          "5": {
+            "kept": 44,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95174,
+            "ape": 3.03318
+          },
+          "10": {
+            "kept": 88,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.94341,
+            "ape": 3.10915
+          },
+          "15": {
+            "kept": 132,
+            "expected_failures": 1.0,
+            "risk": 0.00758,
+            "dice": 0.93464,
+            "ape": 3.01013
+          },
+          "20": {
+            "kept": 176,
+            "expected_failures": 2.0,
+            "risk": 0.01136,
+            "dice": 0.93007,
+            "ape": 3.09665
+          },
+          "25": {
+            "kept": 220,
+            "expected_failures": 9.0,
+            "risk": 0.04091,
+            "dice": 0.9231,
+            "ape": 3.26581
+          },
+          "30": {
+            "kept": 264,
+            "expected_failures": 13.0,
+            "risk": 0.04924,
+            "dice": 0.91891,
+            "ape": 3.415
+          },
+          "35": {
+            "kept": 308,
+            "expected_failures": 20.0,
+            "risk": 0.06494,
+            "dice": 0.91465,
+            "ape": 3.65068
+          },
+          "40": {
+            "kept": 352,
+            "expected_failures": 27.0,
+            "risk": 0.0767,
+            "dice": 0.91052,
+            "ape": 3.74016
+          },
+          "45": {
+            "kept": 396,
+            "expected_failures": 38.0,
+            "risk": 0.09596,
+            "dice": 0.90591,
+            "ape": 3.74586
+          },
+          "50": {
+            "kept": 440,
+            "expected_failures": 56.0,
+            "risk": 0.12727,
+            "dice": 0.89987,
+            "ape": 3.96803
+          },
+          "55": {
+            "kept": 484,
+            "expected_failures": 76.0,
+            "risk": 0.15702,
+            "dice": 0.89633,
+            "ape": 3.99409
+          },
+          "60": {
+            "kept": 528,
+            "expected_failures": 101.0,
+            "risk": 0.19129,
+            "dice": 0.8912,
+            "ape": 4.05168
+          },
+          "65": {
+            "kept": 572,
+            "expected_failures": 128.0,
+            "risk": 0.22378,
+            "dice": 0.88638,
+            "ape": 4.1613
+          },
+          "70": {
+            "kept": 616,
+            "expected_failures": 155.0,
+            "risk": 0.25162,
+            "dice": 0.88166,
+            "ape": 4.21484
+          },
+          "75": {
+            "kept": 660,
+            "expected_failures": 187.0,
+            "risk": 0.28333,
+            "dice": 0.87691,
+            "ape": 4.38589
+          },
+          "80": {
+            "kept": 704,
+            "expected_failures": 221.0,
+            "risk": 0.31392,
+            "dice": 0.87185,
+            "ape": 4.57352
+          },
+          "85": {
+            "kept": 748,
+            "expected_failures": 253.0,
+            "risk": 0.33824,
+            "dice": 0.86579,
+            "ape": 4.67107
+          },
+          "90": {
+            "kept": 792,
+            "expected_failures": 292.0,
+            "risk": 0.36869,
+            "dice": 0.8586,
+            "ape": 4.96027
+          },
+          "95": {
+            "kept": 836,
+            "expected_failures": 336.0,
+            "risk": 0.40191,
+            "dice": 0.84849,
+            "ape": 5.53693
+          },
+          "100": {
+            "kept": 880,
+            "expected_failures": 378.0,
+            "risk": 0.42955,
+            "dice": 0.83228,
+            "ape": 6.28406
+          }
+        },
+        "auc_ci": [
+          0.86504,
+          0.91204
+        ],
+        "delta_ci": [
+          0.02983,
+          0.06201
+        ],
+        "draws": 2000
+      }
+    },
+    "train_thresholds": {
+      "train_n": 398,
+      "points": {
+        "20": {
+          "threshold": 0.9119940183232257,
+          "kept": 170,
+          "failures": 2,
+          "ape": 3.29779
+        },
+        "40": {
+          "threshold": 0.869617089625187,
+          "kept": 364,
+          "failures": 16,
+          "ape": 3.65771
+        },
+        "50": {
+          "threshold": 0.8569645453705335,
+          "kept": 454,
+          "failures": 43,
+          "ape": 3.85737
+        },
+        "60": {
+          "threshold": 0.844969657265879,
+          "kept": 521,
+          "failures": 77,
+          "ape": 4.03444
+        },
+        "80": {
+          "threshold": 0.8034551443368159,
+          "kept": 703,
+          "failures": 206,
+          "ape": 4.42008
+        },
+        "90": {
+          "threshold": 0.7603986657974879,
+          "kept": 795,
+          "failures": 294,
+          "ape": 4.8368
+        }
+      }
+    }
+  },
+  "UCL": {
+    "n": 49,
+    "failures": 16,
+    "cutoff": 0.85,
+    "methods": {
+      "gate": {
+        "auc": 0.90909,
+        "delta": 0.0,
+        "aurc": 0.09448,
+        "distinct": 49,
+        "points": {
+          "5": {
+            "kept": 2,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.94453,
+            "ape": 0.2292
+          },
+          "10": {
+            "kept": 5,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95076,
+            "ape": 1.29387
+          },
+          "15": {
+            "kept": 7,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93562,
+            "ape": 2.78628
+          },
+          "20": {
+            "kept": 10,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93529,
+            "ape": 2.64357
+          },
+          "25": {
+            "kept": 12,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93317,
+            "ape": 2.6782
+          },
+          "30": {
+            "kept": 15,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.92926,
+            "ape": 2.58509
+          },
+          "35": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.92956,
+            "ape": 2.38595
+          },
+          "40": {
+            "kept": 20,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.92971,
+            "ape": 2.20892
+          },
+          "45": {
+            "kept": 22,
+            "expected_failures": 1.0,
+            "risk": 0.04545,
+            "dice": 0.9264,
+            "ape": 2.29519
+          },
+          "50": {
+            "kept": 25,
+            "expected_failures": 1.0,
+            "risk": 0.04,
+            "dice": 0.91891,
+            "ape": 2.57616
+          },
+          "55": {
+            "kept": 27,
+            "expected_failures": 1.0,
+            "risk": 0.03704,
+            "dice": 0.91627,
+            "ape": 3.22815
+          },
+          "60": {
+            "kept": 29,
+            "expected_failures": 2.0,
+            "risk": 0.06897,
+            "dice": 0.91284,
+            "ape": 3.1404
+          },
+          "65": {
+            "kept": 32,
+            "expected_failures": 4.0,
+            "risk": 0.125,
+            "dice": 0.90674,
+            "ape": 3.47128
+          },
+          "70": {
+            "kept": 34,
+            "expected_failures": 6.0,
+            "risk": 0.17647,
+            "dice": 0.8995,
+            "ape": 3.73155
+          },
+          "75": {
+            "kept": 37,
+            "expected_failures": 6.0,
+            "risk": 0.16216,
+            "dice": 0.89999,
+            "ape": 4.28259
+          },
+          "80": {
+            "kept": 39,
+            "expected_failures": 7.0,
+            "risk": 0.17949,
+            "dice": 0.89664,
+            "ape": 4.59712
+          },
+          "85": {
+            "kept": 42,
+            "expected_failures": 10.0,
+            "risk": 0.2381,
+            "dice": 0.88625,
+            "ape": 4.42739
+          },
+          "90": {
+            "kept": 44,
+            "expected_failures": 11.0,
+            "risk": 0.25,
+            "dice": 0.88294,
+            "ape": 4.45115
+          },
+          "95": {
+            "kept": 47,
+            "expected_failures": 14.0,
+            "risk": 0.29787,
+            "dice": 0.86963,
+            "ape": 4.72287
+          },
+          "100": {
+            "kept": 49,
+            "expected_failures": 16.0,
+            "risk": 0.32653,
+            "dice": 0.84803,
+            "ape": 5.47611
+          }
+        },
+        "auc_ci": [
+          0.8,
+          0.98539
+        ],
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "draws": 1998
+      },
+      "compactness": {
+        "auc": 0.97917,
+        "delta": -0.07008,
+        "aurc": 0.07026,
+        "distinct": 49,
+        "points": {
+          "5": {
+            "kept": 2,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95614,
+            "ape": 0.98918
+          },
+          "10": {
+            "kept": 5,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95192,
+            "ape": 1.41945
+          },
+          "15": {
+            "kept": 7,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95169,
+            "ape": 1.32239
+          },
+          "20": {
+            "kept": 10,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9411,
+            "ape": 2.28221
+          },
+          "25": {
+            "kept": 12,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.94116,
+            "ape": 2.2752
+          },
+          "30": {
+            "kept": 15,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93558,
+            "ape": 2.32985
+          },
+          "35": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93126,
+            "ape": 2.35779
+          },
+          "40": {
+            "kept": 20,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.92653,
+            "ape": 2.23653
+          },
+          "45": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9263,
+            "ape": 2.68443
+          },
+          "50": {
+            "kept": 25,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9215,
+            "ape": 3.1836
+          },
+          "55": {
+            "kept": 27,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91917,
+            "ape": 3.99522
+          },
+          "60": {
+            "kept": 29,
+            "expected_failures": 1.0,
+            "risk": 0.03448,
+            "dice": 0.91441,
+            "ape": 4.44523
+          },
+          "65": {
+            "kept": 32,
+            "expected_failures": 1.0,
+            "risk": 0.03125,
+            "dice": 0.91471,
+            "ape": 4.15511
+          },
+          "70": {
+            "kept": 34,
+            "expected_failures": 2.0,
+            "risk": 0.05882,
+            "dice": 0.90229,
+            "ape": 4.99436
+          },
+          "75": {
+            "kept": 37,
+            "expected_failures": 5.0,
+            "risk": 0.13514,
+            "dice": 0.89556,
+            "ape": 4.91438
+          },
+          "80": {
+            "kept": 39,
+            "expected_failures": 7.0,
+            "risk": 0.17949,
+            "dice": 0.88669,
+            "ape": 4.79534
+          },
+          "85": {
+            "kept": 42,
+            "expected_failures": 9.0,
+            "risk": 0.21429,
+            "dice": 0.86835,
+            "ape": 5.34031
+          },
+          "90": {
+            "kept": 44,
+            "expected_failures": 11.0,
+            "risk": 0.25,
+            "dice": 0.86626,
+            "ape": 5.21114
+          },
+          "95": {
+            "kept": 47,
+            "expected_failures": 14.0,
+            "risk": 0.29787,
+            "dice": 0.85295,
+            "ape": 5.56381
+          },
+          "100": {
+            "kept": 49,
+            "expected_failures": 16.0,
+            "risk": 0.32653,
+            "dice": 0.84803,
+            "ape": 5.47611
+          }
+        },
+        "auc_ci": [
+          0.93463,
+          1.0
+        ],
+        "delta_ci": [
+          -0.17286,
+          0.0119
+        ],
+        "draws": 1998
+      },
+      "entropy": {
+        "auc": 0.79545,
+        "delta": 0.11364,
+        "aurc": 0.14227,
+        "distinct": 49,
+        "points": {
+          "5": {
+            "kept": 2,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93078,
+            "ape": 1.92748
+          },
+          "10": {
+            "kept": 5,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93224,
+            "ape": 1.87526
+          },
+          "15": {
+            "kept": 7,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93213,
+            "ape": 1.59444
+          },
+          "20": {
+            "kept": 10,
+            "expected_failures": 1.0,
+            "risk": 0.1,
+            "dice": 0.92262,
+            "ape": 1.88948
+          },
+          "25": {
+            "kept": 12,
+            "expected_failures": 1.0,
+            "risk": 0.08333,
+            "dice": 0.92168,
+            "ape": 1.82143
+          },
+          "30": {
+            "kept": 15,
+            "expected_failures": 1.0,
+            "risk": 0.06667,
+            "dice": 0.91689,
+            "ape": 2.02792
+          },
+          "35": {
+            "kept": 17,
+            "expected_failures": 1.0,
+            "risk": 0.05882,
+            "dice": 0.92055,
+            "ape": 1.99454
+          },
+          "40": {
+            "kept": 20,
+            "expected_failures": 2.0,
+            "risk": 0.1,
+            "dice": 0.91199,
+            "ape": 3.09816
+          },
+          "45": {
+            "kept": 22,
+            "expected_failures": 2.0,
+            "risk": 0.09091,
+            "dice": 0.90853,
+            "ape": 3.66303
+          },
+          "50": {
+            "kept": 25,
+            "expected_failures": 3.0,
+            "risk": 0.12,
+            "dice": 0.90878,
+            "ape": 3.48743
+          },
+          "55": {
+            "kept": 27,
+            "expected_failures": 3.0,
+            "risk": 0.11111,
+            "dice": 0.90809,
+            "ape": 3.86454
+          },
+          "60": {
+            "kept": 29,
+            "expected_failures": 4.0,
+            "risk": 0.13793,
+            "dice": 0.90673,
+            "ape": 4.06181
+          },
+          "65": {
+            "kept": 32,
+            "expected_failures": 7.0,
+            "risk": 0.21875,
+            "dice": 0.89782,
+            "ape": 4.03192
+          },
+          "70": {
+            "kept": 34,
+            "expected_failures": 7.0,
+            "risk": 0.20588,
+            "dice": 0.89708,
+            "ape": 4.02163
+          },
+          "75": {
+            "kept": 37,
+            "expected_failures": 9.0,
+            "risk": 0.24324,
+            "dice": 0.89107,
+            "ape": 3.89742
+          },
+          "80": {
+            "kept": 39,
+            "expected_failures": 10.0,
+            "risk": 0.25641,
+            "dice": 0.88709,
+            "ape": 3.83334
+          },
+          "85": {
+            "kept": 42,
+            "expected_failures": 11.0,
+            "risk": 0.2619,
+            "dice": 0.88482,
+            "ape": 4.07105
+          },
+          "90": {
+            "kept": 44,
+            "expected_failures": 13.0,
+            "risk": 0.29545,
+            "dice": 0.87687,
+            "ape": 4.03798
+          },
+          "95": {
+            "kept": 47,
+            "expected_failures": 14.0,
+            "risk": 0.29787,
+            "dice": 0.86676,
+            "ape": 4.71282
+          },
+          "100": {
+            "kept": 49,
+            "expected_failures": 16.0,
+            "risk": 0.32653,
+            "dice": 0.84803,
+            "ape": 5.47611
+          }
+        },
+        "auc_ci": [
+          0.65925,
+          0.93081
+        ],
+        "delta_ci": [
+          0.01394,
+          0.20312
+        ],
+        "draws": 1998
+      },
+      "mean_prob": {
+        "auc": 0.74242,
+        "delta": 0.16667,
+        "aurc": 0.15686,
+        "distinct": 49,
+        "points": {
+          "5": {
+            "kept": 2,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93051,
+            "ape": 1.54914
+          },
+          "10": {
+            "kept": 5,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9332,
+            "ape": 1.4683
+          },
+          "15": {
+            "kept": 7,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93173,
+            "ape": 1.73017
+          },
+          "20": {
+            "kept": 10,
+            "expected_failures": 1.0,
+            "risk": 0.1,
+            "dice": 0.91826,
+            "ape": 1.88659
+          },
+          "25": {
+            "kept": 12,
+            "expected_failures": 1.0,
+            "risk": 0.08333,
+            "dice": 0.91712,
+            "ape": 2.00512
+          },
+          "30": {
+            "kept": 15,
+            "expected_failures": 1.0,
+            "risk": 0.06667,
+            "dice": 0.91689,
+            "ape": 2.02792
+          },
+          "35": {
+            "kept": 17,
+            "expected_failures": 1.0,
+            "risk": 0.05882,
+            "dice": 0.91541,
+            "ape": 2.49773
+          },
+          "40": {
+            "kept": 20,
+            "expected_failures": 1.0,
+            "risk": 0.05,
+            "dice": 0.91434,
+            "ape": 3.67667
+          },
+          "45": {
+            "kept": 22,
+            "expected_failures": 1.0,
+            "risk": 0.04545,
+            "dice": 0.91701,
+            "ape": 3.50574
+          },
+          "50": {
+            "kept": 25,
+            "expected_failures": 4.0,
+            "risk": 0.16,
+            "dice": 0.90369,
+            "ape": 3.83507
+          },
+          "55": {
+            "kept": 27,
+            "expected_failures": 5.0,
+            "risk": 0.18519,
+            "dice": 0.89889,
+            "ape": 4.2644
+          },
+          "60": {
+            "kept": 29,
+            "expected_failures": 5.0,
+            "risk": 0.17241,
+            "dice": 0.89903,
+            "ape": 4.08664
+          },
+          "65": {
+            "kept": 32,
+            "expected_failures": 7.0,
+            "risk": 0.21875,
+            "dice": 0.89557,
+            "ape": 3.90148
+          },
+          "70": {
+            "kept": 34,
+            "expected_failures": 9.0,
+            "risk": 0.26471,
+            "dice": 0.88872,
+            "ape": 3.76855
+          },
+          "75": {
+            "kept": 37,
+            "expected_failures": 11.0,
+            "risk": 0.2973,
+            "dice": 0.88009,
+            "ape": 3.63827
+          },
+          "80": {
+            "kept": 39,
+            "expected_failures": 12.0,
+            "risk": 0.30769,
+            "dice": 0.87611,
+            "ape": 3.63746
+          },
+          "85": {
+            "kept": 42,
+            "expected_failures": 14.0,
+            "risk": 0.33333,
+            "dice": 0.86339,
+            "ape": 4.09439
+          },
+          "90": {
+            "kept": 44,
+            "expected_failures": 14.0,
+            "risk": 0.31818,
+            "dice": 0.86475,
+            "ape": 4.44974
+          },
+          "95": {
+            "kept": 47,
+            "expected_failures": 14.0,
+            "risk": 0.29787,
+            "dice": 0.86676,
+            "ape": 4.71282
+          },
+          "100": {
+            "kept": 49,
+            "expected_failures": 16.0,
+            "risk": 0.32653,
+            "dice": 0.84803,
+            "ape": 5.47611
+          }
+        },
+        "auc_ci": [
+          0.60523,
+          0.9137
+        ],
+        "delta_ci": [
+          0.0491,
+          0.26113
+        ],
+        "draws": 1998
+      },
+      "max_prob": {
+        "auc": 0.8286,
+        "delta": 0.08049,
+        "aurc": 0.12195,
+        "distinct": 25,
+        "points": {
+          "5": {
+            "kept": 2,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91434,
+            "ape": 6.25926
+          },
+          "10": {
+            "kept": 5,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91434,
+            "ape": 6.25926
+          },
+          "15": {
+            "kept": 7,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91434,
+            "ape": 6.25926
+          },
+          "20": {
+            "kept": 10,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91434,
+            "ape": 6.25926
+          },
+          "25": {
+            "kept": 12,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91434,
+            "ape": 6.25926
+          },
+          "30": {
+            "kept": 15,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91434,
+            "ape": 6.25926
+          },
+          "35": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91429,
+            "ape": 5.71339
+          },
+          "40": {
+            "kept": 20,
+            "expected_failures": 0.5,
+            "risk": 0.025,
+            "dice": 0.91434,
+            "ape": 5.33467
+          },
+          "45": {
+            "kept": 22,
+            "expected_failures": 1.0,
+            "risk": 0.04545,
+            "dice": 0.9144,
+            "ape": 5.21089
+          },
+          "50": {
+            "kept": 25,
+            "expected_failures": 2.5,
+            "risk": 0.1,
+            "dice": 0.90978,
+            "ape": 5.15613
+          },
+          "55": {
+            "kept": 27,
+            "expected_failures": 4.0,
+            "risk": 0.14815,
+            "dice": 0.89453,
+            "ape": 5.81004
+          },
+          "60": {
+            "kept": 29,
+            "expected_failures": 5.0,
+            "risk": 0.17241,
+            "dice": 0.88994,
+            "ape": 5.60287
+          },
+          "65": {
+            "kept": 32,
+            "expected_failures": 7.0,
+            "risk": 0.21875,
+            "dice": 0.88735,
+            "ape": 5.26277
+          },
+          "70": {
+            "kept": 34,
+            "expected_failures": 8.0,
+            "risk": 0.23529,
+            "dice": 0.88257,
+            "ape": 5.30139
+          },
+          "75": {
+            "kept": 37,
+            "expected_failures": 9.0,
+            "risk": 0.24324,
+            "dice": 0.87899,
+            "ape": 5.19003
+          },
+          "80": {
+            "kept": 39,
+            "expected_failures": 10.0,
+            "risk": 0.25641,
+            "dice": 0.87567,
+            "ape": 5.13068
+          },
+          "85": {
+            "kept": 42,
+            "expected_failures": 10.0,
+            "risk": 0.2381,
+            "dice": 0.87912,
+            "ape": 4.91396
+          },
+          "90": {
+            "kept": 44,
+            "expected_failures": 11.0,
+            "risk": 0.25,
+            "dice": 0.87885,
+            "ape": 4.7923
+          },
+          "95": {
+            "kept": 47,
+            "expected_failures": 14.0,
+            "risk": 0.29787,
+            "dice": 0.86243,
+            "ape": 4.98768
+          },
+          "100": {
+            "kept": 49,
+            "expected_failures": 16.0,
+            "risk": 0.32653,
+            "dice": 0.84803,
+            "ape": 5.47611
+          }
+        },
+        "auc_ci": [
+          0.55727,
+          0.98958
+        ],
+        "delta_ci": [
+          -0.16189,
+          0.40239
+        ],
+        "draws": 1998
+      },
+      "lcc_ratio": {
+        "auc": 0.58712,
+        "delta": 0.32197,
+        "aurc": 0.28184,
+        "distinct": 49,
+        "points": {
+          "5": {
+            "kept": 2,
+            "expected_failures": 1.0,
+            "risk": 0.5,
+            "dice": 0.88306,
+            "ape": 2.03173
+          },
+          "10": {
+            "kept": 5,
+            "expected_failures": 2.0,
+            "risk": 0.4,
+            "dice": 0.88028,
+            "ape": 1.51061
+          },
+          "15": {
+            "kept": 7,
+            "expected_failures": 2.0,
+            "risk": 0.28571,
+            "dice": 0.88372,
+            "ape": 1.88554
+          },
+          "20": {
+            "kept": 10,
+            "expected_failures": 2.0,
+            "risk": 0.2,
+            "dice": 0.90089,
+            "ape": 2.02401
+          },
+          "25": {
+            "kept": 12,
+            "expected_failures": 2.0,
+            "risk": 0.16667,
+            "dice": 0.90414,
+            "ape": 2.20884
+          },
+          "30": {
+            "kept": 15,
+            "expected_failures": 3.0,
+            "risk": 0.2,
+            "dice": 0.89581,
+            "ape": 2.68437
+          },
+          "35": {
+            "kept": 17,
+            "expected_failures": 5.0,
+            "risk": 0.29412,
+            "dice": 0.88696,
+            "ape": 3.57581
+          },
+          "40": {
+            "kept": 20,
+            "expected_failures": 5.0,
+            "risk": 0.25,
+            "dice": 0.89245,
+            "ape": 3.35292
+          },
+          "45": {
+            "kept": 22,
+            "expected_failures": 6.0,
+            "risk": 0.27273,
+            "dice": 0.88978,
+            "ape": 3.16681
+          },
+          "50": {
+            "kept": 25,
+            "expected_failures": 6.0,
+            "risk": 0.24,
+            "dice": 0.89295,
+            "ape": 3.71923
+          },
+          "55": {
+            "kept": 27,
+            "expected_failures": 8.0,
+            "risk": 0.2963,
+            "dice": 0.8819,
+            "ape": 3.68122
+          },
+          "60": {
+            "kept": 29,
+            "expected_failures": 9.0,
+            "risk": 0.31034,
+            "dice": 0.87995,
+            "ape": 3.66946
+          },
+          "65": {
+            "kept": 32,
+            "expected_failures": 10.0,
+            "risk": 0.3125,
+            "dice": 0.87643,
+            "ape": 3.76682
+          },
+          "70": {
+            "kept": 34,
+            "expected_failures": 10.0,
+            "risk": 0.29412,
+            "dice": 0.87549,
+            "ape": 4.58216
+          },
+          "75": {
+            "kept": 37,
+            "expected_failures": 11.0,
+            "risk": 0.2973,
+            "dice": 0.87275,
+            "ape": 4.58911
+          },
+          "80": {
+            "kept": 39,
+            "expected_failures": 12.0,
+            "risk": 0.30769,
+            "dice": 0.87083,
+            "ape": 4.52345
+          },
+          "85": {
+            "kept": 42,
+            "expected_failures": 13.0,
+            "risk": 0.30952,
+            "dice": 0.87218,
+            "ape": 4.25743
+          },
+          "90": {
+            "kept": 44,
+            "expected_failures": 13.0,
+            "risk": 0.29545,
+            "dice": 0.87376,
+            "ape": 4.40978
+          },
+          "95": {
+            "kept": 47,
+            "expected_failures": 14.0,
+            "risk": 0.29787,
+            "dice": 0.86339,
+            "ape": 4.91725
+          },
+          "100": {
+            "kept": 49,
+            "expected_failures": 16.0,
+            "risk": 0.32653,
+            "dice": 0.84803,
+            "ape": 5.47611
+          }
+        },
+        "auc_ci": [
+          0.4057,
+          0.72794
+        ],
+        "delta_ci": [
+          0.20631,
+          0.46429
+        ],
+        "draws": 1998
+      },
+      "ambiguity": {
+        "auc": 0.79167,
+        "delta": 0.11742,
+        "aurc": 0.13934,
+        "distinct": 49,
+        "points": {
+          "5": {
+            "kept": 2,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93078,
+            "ape": 1.92748
+          },
+          "10": {
+            "kept": 5,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93224,
+            "ape": 1.87526
+          },
+          "15": {
+            "kept": 7,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93213,
+            "ape": 1.59444
+          },
+          "20": {
+            "kept": 10,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93088,
+            "ape": 1.739
+          },
+          "25": {
+            "kept": 12,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.92764,
+            "ape": 1.88213
+          },
+          "30": {
+            "kept": 15,
+            "expected_failures": 1.0,
+            "risk": 0.06667,
+            "dice": 0.92271,
+            "ape": 1.92345
+          },
+          "35": {
+            "kept": 17,
+            "expected_failures": 1.0,
+            "risk": 0.05882,
+            "dice": 0.91732,
+            "ape": 3.06581
+          },
+          "40": {
+            "kept": 20,
+            "expected_failures": 2.0,
+            "risk": 0.1,
+            "dice": 0.90938,
+            "ape": 3.40577
+          },
+          "45": {
+            "kept": 22,
+            "expected_failures": 3.0,
+            "risk": 0.13636,
+            "dice": 0.90302,
+            "ape": 3.66015
+          },
+          "50": {
+            "kept": 25,
+            "expected_failures": 3.0,
+            "risk": 0.12,
+            "dice": 0.90837,
+            "ape": 3.49781
+          },
+          "55": {
+            "kept": 27,
+            "expected_failures": 4.0,
+            "risk": 0.14815,
+            "dice": 0.90407,
+            "ape": 3.98156
+          },
+          "60": {
+            "kept": 29,
+            "expected_failures": 4.0,
+            "risk": 0.13793,
+            "dice": 0.90673,
+            "ape": 4.06181
+          },
+          "65": {
+            "kept": 32,
+            "expected_failures": 6.0,
+            "risk": 0.1875,
+            "dice": 0.89912,
+            "ape": 4.05542
+          },
+          "70": {
+            "kept": 34,
+            "expected_failures": 7.0,
+            "risk": 0.20588,
+            "dice": 0.89724,
+            "ape": 4.09336
+          },
+          "75": {
+            "kept": 37,
+            "expected_failures": 10.0,
+            "risk": 0.27027,
+            "dice": 0.88671,
+            "ape": 3.91617
+          },
+          "80": {
+            "kept": 39,
+            "expected_failures": 10.0,
+            "risk": 0.25641,
+            "dice": 0.88671,
+            "ape": 4.2026
+          },
+          "85": {
+            "kept": 42,
+            "expected_failures": 12.0,
+            "risk": 0.28571,
+            "dice": 0.88041,
+            "ape": 4.05777
+          },
+          "90": {
+            "kept": 44,
+            "expected_failures": 13.0,
+            "risk": 0.29545,
+            "dice": 0.87687,
+            "ape": 4.03798
+          },
+          "95": {
+            "kept": 47,
+            "expected_failures": 15.0,
+            "risk": 0.31915,
+            "dice": 0.85977,
+            "ape": 4.95508
+          },
+          "100": {
+            "kept": 49,
+            "expected_failures": 16.0,
+            "risk": 0.32653,
+            "dice": 0.84803,
+            "ape": 5.47611
+          }
+        },
+        "auc_ci": [
+          0.64994,
+          0.93414
+        ],
+        "delta_ci": [
+          0.02167,
+          0.21306
+        ],
+        "draws": 1998
+      },
+      "sharpness": {
+        "auc": 0.70076,
+        "delta": 0.20833,
+        "aurc": 0.17518,
+        "distinct": 49,
+        "points": {
+          "5": {
+            "kept": 2,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.94401,
+            "ape": 4.77899
+          },
+          "10": {
+            "kept": 5,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93599,
+            "ape": 3.39759
+          },
+          "15": {
+            "kept": 7,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93821,
+            "ape": 2.94012
+          },
+          "20": {
+            "kept": 10,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.92964,
+            "ape": 4.65805
+          },
+          "25": {
+            "kept": 12,
+            "expected_failures": 1.0,
+            "risk": 0.08333,
+            "dice": 0.89567,
+            "ape": 6.15051
+          },
+          "30": {
+            "kept": 15,
+            "expected_failures": 1.0,
+            "risk": 0.06667,
+            "dice": 0.89871,
+            "ape": 5.35949
+          },
+          "35": {
+            "kept": 17,
+            "expected_failures": 1.0,
+            "risk": 0.05882,
+            "dice": 0.89886,
+            "ape": 5.46256
+          },
+          "40": {
+            "kept": 20,
+            "expected_failures": 2.0,
+            "risk": 0.1,
+            "dice": 0.89256,
+            "ape": 5.81999
+          },
+          "45": {
+            "kept": 22,
+            "expected_failures": 3.0,
+            "risk": 0.13636,
+            "dice": 0.88412,
+            "ape": 6.24034
+          },
+          "50": {
+            "kept": 25,
+            "expected_failures": 6.0,
+            "risk": 0.24,
+            "dice": 0.8742,
+            "ape": 5.9188
+          },
+          "55": {
+            "kept": 27,
+            "expected_failures": 7.0,
+            "risk": 0.25926,
+            "dice": 0.87169,
+            "ape": 5.60297
+          },
+          "60": {
+            "kept": 29,
+            "expected_failures": 8.0,
+            "risk": 0.27586,
+            "dice": 0.87212,
+            "ape": 5.32639
+          },
+          "65": {
+            "kept": 32,
+            "expected_failures": 9.0,
+            "risk": 0.28125,
+            "dice": 0.8728,
+            "ape": 5.22812
+          },
+          "70": {
+            "kept": 34,
+            "expected_failures": 10.0,
+            "risk": 0.29412,
+            "dice": 0.87103,
+            "ape": 5.28031
+          },
+          "75": {
+            "kept": 37,
+            "expected_failures": 12.0,
+            "risk": 0.32432,
+            "dice": 0.85521,
+            "ape": 5.90405
+          },
+          "80": {
+            "kept": 39,
+            "expected_failures": 12.0,
+            "risk": 0.30769,
+            "dice": 0.8589,
+            "ape": 5.67413
+          },
+          "85": {
+            "kept": 42,
+            "expected_failures": 12.0,
+            "risk": 0.28571,
+            "dice": 0.86307,
+            "ape": 5.45021
+          },
+          "90": {
+            "kept": 44,
+            "expected_failures": 12.0,
+            "risk": 0.27273,
+            "dice": 0.86497,
+            "ape": 5.43608
+          },
+          "95": {
+            "kept": 47,
+            "expected_failures": 14.0,
+            "risk": 0.29787,
+            "dice": 0.85295,
+            "ape": 5.56381
+          },
+          "100": {
+            "kept": 49,
+            "expected_failures": 16.0,
+            "risk": 0.32653,
+            "dice": 0.84803,
+            "ape": 5.47611
+          }
+        },
+        "auc_ci": [
+          0.46193,
+          0.83983
+        ],
+        "delta_ci": [
+          0.03042,
+          0.43781
+        ],
+        "draws": 1998
+      },
+      "no_flip": {
+        "auc": 0.87121,
+        "delta": 0.03788,
+        "aurc": 0.10838,
+        "distinct": 49,
+        "points": {
+          "5": {
+            "kept": 2,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.94453,
+            "ape": 0.2292
+          },
+          "10": {
+            "kept": 5,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95077,
+            "ape": 1.13201
+          },
+          "15": {
+            "kept": 7,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93477,
+            "ape": 2.61811
+          },
+          "20": {
+            "kept": 10,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93152,
+            "ape": 2.65246
+          },
+          "25": {
+            "kept": 12,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93319,
+            "ape": 2.58375
+          },
+          "30": {
+            "kept": 15,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93123,
+            "ape": 2.61252
+          },
+          "35": {
+            "kept": 17,
+            "expected_failures": 1.0,
+            "risk": 0.05882,
+            "dice": 0.92469,
+            "ape": 2.56794
+          },
+          "40": {
+            "kept": 20,
+            "expected_failures": 1.0,
+            "risk": 0.05,
+            "dice": 0.92496,
+            "ape": 2.31212
+          },
+          "45": {
+            "kept": 22,
+            "expected_failures": 1.0,
+            "risk": 0.04545,
+            "dice": 0.92176,
+            "ape": 2.23222
+          },
+          "50": {
+            "kept": 25,
+            "expected_failures": 1.0,
+            "risk": 0.04,
+            "dice": 0.91717,
+            "ape": 3.23023
+          },
+          "55": {
+            "kept": 27,
+            "expected_failures": 2.0,
+            "risk": 0.07407,
+            "dice": 0.91206,
+            "ape": 3.41918
+          },
+          "60": {
+            "kept": 29,
+            "expected_failures": 3.0,
+            "risk": 0.10345,
+            "dice": 0.90832,
+            "ape": 3.64938
+          },
+          "65": {
+            "kept": 32,
+            "expected_failures": 5.0,
+            "risk": 0.15625,
+            "dice": 0.90215,
+            "ape": 3.60192
+          },
+          "70": {
+            "kept": 34,
+            "expected_failures": 6.0,
+            "risk": 0.17647,
+            "dice": 0.8995,
+            "ape": 3.73155
+          },
+          "75": {
+            "kept": 37,
+            "expected_failures": 8.0,
+            "risk": 0.21622,
+            "dice": 0.89231,
+            "ape": 4.05002
+          },
+          "80": {
+            "kept": 39,
+            "expected_failures": 8.0,
+            "risk": 0.20513,
+            "dice": 0.89226,
+            "ape": 4.50279
+          },
+          "85": {
+            "kept": 42,
+            "expected_failures": 10.0,
+            "risk": 0.2381,
+            "dice": 0.88741,
+            "ape": 4.44148
+          },
+          "90": {
+            "kept": 44,
+            "expected_failures": 12.0,
+            "risk": 0.27273,
+            "dice": 0.87984,
+            "ape": 4.34728
+          },
+          "95": {
+            "kept": 47,
+            "expected_failures": 14.0,
+            "risk": 0.29787,
+            "dice": 0.86963,
+            "ape": 4.72287
+          },
+          "100": {
+            "kept": 49,
+            "expected_failures": 16.0,
+            "risk": 0.32653,
+            "dice": 0.84803,
+            "ape": 5.47611
+          }
+        },
+        "auc_ci": [
+          0.76186,
+          0.97071
+        ],
+        "delta_ci": [
+          -0.00647,
+          0.07145
+        ],
+        "draws": 1998
+      },
+      "flip": {
+        "auc": 0.88636,
+        "delta": 0.02273,
+        "aurc": 0.1012,
+        "distinct": 49,
+        "points": {
+          "5": {
+            "kept": 2,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93078,
+            "ape": 1.92748
+          },
+          "10": {
+            "kept": 5,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.94202,
+            "ape": 2.28096
+          },
+          "15": {
+            "kept": 7,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93929,
+            "ape": 2.27335
+          },
+          "20": {
+            "kept": 10,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93209,
+            "ape": 1.89276
+          },
+          "25": {
+            "kept": 12,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93306,
+            "ape": 1.87929
+          },
+          "30": {
+            "kept": 15,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93645,
+            "ape": 1.79587
+          },
+          "35": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.93278,
+            "ape": 1.9231
+          },
+          "40": {
+            "kept": 20,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.92577,
+            "ape": 2.73787
+          },
+          "45": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.92346,
+            "ape": 2.99466
+          },
+          "50": {
+            "kept": 25,
+            "expected_failures": 2.0,
+            "risk": 0.08,
+            "dice": 0.91436,
+            "ape": 2.98744
+          },
+          "55": {
+            "kept": 27,
+            "expected_failures": 2.0,
+            "risk": 0.07407,
+            "dice": 0.91592,
+            "ape": 3.01889
+          },
+          "60": {
+            "kept": 29,
+            "expected_failures": 3.0,
+            "risk": 0.10345,
+            "dice": 0.91007,
+            "ape": 3.19035
+          },
+          "65": {
+            "kept": 32,
+            "expected_failures": 5.0,
+            "risk": 0.15625,
+            "dice": 0.90207,
+            "ape": 3.1434
+          },
+          "70": {
+            "kept": 34,
+            "expected_failures": 6.0,
+            "risk": 0.17647,
+            "dice": 0.89852,
+            "ape": 3.49458
+          },
+          "75": {
+            "kept": 37,
+            "expected_failures": 8.0,
+            "risk": 0.21622,
+            "dice": 0.8909,
+            "ape": 4.09928
+          },
+          "80": {
+            "kept": 39,
+            "expected_failures": 9.0,
+            "risk": 0.23077,
+            "dice": 0.88801,
+            "ape": 4.42321
+          },
+          "85": {
+            "kept": 42,
+            "expected_failures": 10.0,
+            "risk": 0.2381,
+            "dice": 0.88593,
+            "ape": 4.40547
+          },
+          "90": {
+            "kept": 44,
+            "expected_failures": 11.0,
+            "risk": 0.25,
+            "dice": 0.88294,
+            "ape": 4.45115
+          },
+          "95": {
+            "kept": 47,
+            "expected_failures": 14.0,
+            "risk": 0.29787,
+            "dice": 0.86963,
+            "ape": 4.72287
+          },
+          "100": {
+            "kept": 49,
+            "expected_failures": 16.0,
+            "risk": 0.32653,
+            "dice": 0.84803,
+            "ape": 5.47611
+          }
+        },
+        "auc_ci": [
+          0.77859,
+          0.97627
+        ],
+        "delta_ci": [
+          -0.06597,
+          0.10772
+        ],
+        "draws": 1998
+      }
+    },
+    "train_thresholds": {
+      "train_n": 101,
+      "points": {
+        "20": {
+          "threshold": 0.8768748985734508,
+          "kept": 21,
+          "failures": 1,
+          "ape": 2.28394
+        },
+        "40": {
+          "threshold": 0.837887525064664,
+          "kept": 28,
+          "failures": 2,
+          "ape": 3.19015
+        },
+        "50": {
+          "threshold": 0.818110024364886,
+          "kept": 36,
+          "failures": 6,
+          "ape": 4.21911
+        },
+        "60": {
+          "threshold": 0.8013838203537696,
+          "kept": 40,
+          "failures": 8,
+          "ape": 4.49204
+        },
+        "80": {
+          "threshold": 0.771607893633948,
+          "kept": 44,
+          "failures": 11,
+          "ape": 4.45115
+        },
+        "90": {
+          "threshold": 0.7287931867196156,
+          "kept": 45,
+          "failures": 12,
+          "ape": 4.41643
+        }
+      }
+    }
+  },
+  "hip": {
+    "n": 55,
+    "failures": 5,
+    "cutoff": 0.9,
+    "methods": {
+      "gate": {
+        "auc": 0.876,
+        "delta": 0.0,
+        "aurc": 0.01683,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96832
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.97195
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9704
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96878
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96984
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96848
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96729
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96788
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96735
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96627
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9659
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96554
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96351
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96213
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 1.0,
+            "risk": 0.02439,
+            "dice": 0.96034
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 1.0,
+            "risk": 0.02273,
+            "dice": 0.95998
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 2.0,
+            "risk": 0.04255,
+            "dice": 0.95348
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 4.0,
+            "risk": 0.08,
+            "dice": 0.94853
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 5.0,
+            "risk": 0.09615,
+            "dice": 0.94456
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 5.0,
+            "risk": 0.09091,
+            "dice": 0.94372
+          }
+        }
+      },
+      "compactness": {
+        "auc": 0.924,
+        "delta": -0.048,
+        "aurc": 0.01262,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.97562
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.97111
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.97211
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96574
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.966
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96663
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96701
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96685
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96721
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96629
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96451
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96419
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96276
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96213
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 1.0,
+            "risk": 0.02439,
+            "dice": 0.96068
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 2.0,
+            "risk": 0.04545,
+            "dice": 0.95876
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 2.0,
+            "risk": 0.04255,
+            "dice": 0.95764
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 2.0,
+            "risk": 0.04,
+            "dice": 0.95631
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 2.0,
+            "risk": 0.03846,
+            "dice": 0.95521
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 5.0,
+            "risk": 0.09091,
+            "dice": 0.94372
+          }
+        }
+      },
+      "entropy": {
+        "auc": 1.0,
+        "delta": -0.124,
+        "aurc": 0.00508,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96832
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9679
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96855
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96768
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96869
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96842
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96692
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96562
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96441
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96422
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96406
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96329
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.962
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96117
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96139
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95989
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95793
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95746
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 2.0,
+            "risk": 0.03846,
+            "dice": 0.95148
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 5.0,
+            "risk": 0.09091,
+            "dice": 0.94372
+          }
+        }
+      },
+      "mean_prob": {
+        "auc": 1.0,
+        "delta": -0.124,
+        "aurc": 0.00508,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96832
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96948
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96755
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96761
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96895
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96842
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96468
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96425
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96372
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96361
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96406
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96278
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9616
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96146
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9605
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95952
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95793
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95746
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 2.0,
+            "risk": 0.03846,
+            "dice": 0.95148
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 5.0,
+            "risk": 0.09091,
+            "dice": 0.94372
+          }
+        }
+      },
+      "max_prob": {
+        "auc": 0.97,
+        "delta": -0.094,
+        "aurc": 0.00804,
+        "distinct": 5,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96081
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96081
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96081
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96081
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96081
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96081
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96081
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96081
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96081
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96081
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96081
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96081
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96081
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 0.15385,
+            "risk": 0.00394,
+            "dice": 0.9599
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 0.30769,
+            "risk": 0.0075,
+            "dice": 0.95907
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 0.53846,
+            "risk": 0.01224,
+            "dice": 0.95798
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 0.76923,
+            "risk": 0.01637,
+            "dice": 0.95703
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 1.0,
+            "risk": 0.02,
+            "dice": 0.95619
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 2.0,
+            "risk": 0.03846,
+            "dice": 0.95255
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 5.0,
+            "risk": 0.09091,
+            "dice": 0.94372
+          }
+        }
+      },
+      "lcc_ratio": {
+        "auc": 0.928,
+        "delta": -0.052,
+        "aurc": 0.01273,
+        "distinct": 48,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96397
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96397
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96295
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96471
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96003
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95951
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95646
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95772
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95735
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95701
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95804
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95773
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 1.0,
+            "risk": 0.02778,
+            "dice": 0.95525
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 1.0,
+            "risk": 0.02564,
+            "dice": 0.95544
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 1.0,
+            "risk": 0.02439,
+            "dice": 0.95567
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 1.0,
+            "risk": 0.02273,
+            "dice": 0.95554
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 1.0,
+            "risk": 0.02128,
+            "dice": 0.95553
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 2.0,
+            "risk": 0.04,
+            "dice": 0.95091
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 2.0,
+            "risk": 0.03846,
+            "dice": 0.95148
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 5.0,
+            "risk": 0.09091,
+            "dice": 0.94372
+          }
+        }
+      },
+      "ambiguity": {
+        "auc": 1.0,
+        "delta": -0.124,
+        "aurc": 0.00508,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96832
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96382
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96589
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96874
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96813
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96711
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96548
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96453
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96422
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96437
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96427
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96255
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96208
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96161
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96064
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95948
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95793
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95746
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 2.0,
+            "risk": 0.03846,
+            "dice": 0.95148
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 5.0,
+            "risk": 0.09091,
+            "dice": 0.94372
+          }
+        }
+      },
+      "sharpness": {
+        "auc": 0.932,
+        "delta": -0.056,
+        "aurc": 0.01255,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.97505
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96851
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96823
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96801
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96886
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96848
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96696
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96571
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96409
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96301
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96167
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95904
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 1.0,
+            "risk": 0.02778,
+            "dice": 0.95626
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 1.0,
+            "risk": 0.02564,
+            "dice": 0.9552
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 1.0,
+            "risk": 0.02439,
+            "dice": 0.95579
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 1.0,
+            "risk": 0.02273,
+            "dice": 0.95603
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 1.0,
+            "risk": 0.02128,
+            "dice": 0.95566
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 1.0,
+            "risk": 0.02,
+            "dice": 0.95614
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 2.0,
+            "risk": 0.03846,
+            "dice": 0.95521
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 5.0,
+            "risk": 0.09091,
+            "dice": 0.94372
+          }
+        }
+      }
+    }
+  },
+  "ultrasam": {
+    "n": 55,
+    "failures": 2,
+    "cutoff": 0.9,
+    "methods": {
+      "gate": {
+        "auc": 0.92453,
+        "delta": 0.0,
+        "aurc": 0.00388,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96842
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96264
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96344
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95903
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96008
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95988
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95914
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9586
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9569
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95675
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95699
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95734
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95784
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95666
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95672
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95702
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 1.0,
+            "risk": 0.02128,
+            "dice": 0.95201
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 1.0,
+            "risk": 0.02,
+            "dice": 0.95198
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 1.0,
+            "risk": 0.01923,
+            "dice": 0.95233
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 2.0,
+            "risk": 0.03636,
+            "dice": 0.95037
+          }
+        }
+      },
+      "compactness": {
+        "auc": 1.0,
+        "delta": -0.07547,
+        "aurc": 0.001,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96293
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96229
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96145
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9584
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95842
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95717
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95808
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95946
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95921
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9598
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95997
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96007
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95998
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95994
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95932
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95817
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95793
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95671
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 2.0,
+            "risk": 0.03636,
+            "dice": 0.95037
+          }
+        }
+      },
+      "entropy": {
+        "auc": 1.0,
+        "delta": -0.07547,
+        "aurc": 0.001,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96402
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96336
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96278
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96022
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95954
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96076
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96045
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9602
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96034
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96022
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95981
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95989
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95835
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95836
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95821
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95841
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95737
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95676
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95671
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 2.0,
+            "risk": 0.03636,
+            "dice": 0.95037
+          }
+        }
+      },
+      "mean_prob": {
+        "auc": 1.0,
+        "delta": -0.07547,
+        "aurc": 0.001,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96842
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96088
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96083
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9614
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96049
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96076
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96025
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96054
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96064
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95998
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95799
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95836
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95847
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95869
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9583
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95847
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95693
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.957
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95671
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 2.0,
+            "risk": 0.03636,
+            "dice": 0.95037
+          }
+        }
+      },
+      "max_prob": {
+        "auc": 1.0,
+        "delta": -0.07547,
+        "aurc": 0.001,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96468
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95545
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95501
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95648
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95517
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95528
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95622
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95743
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95788
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95737
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95759
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95705
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95722
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95744
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9571
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95751
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95754
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95784
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95693
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 2.0,
+            "risk": 0.03636,
+            "dice": 0.95037
+          }
+        }
+      },
+      "lcc_ratio": {
+        "auc": 0.75,
+        "delta": 0.17453,
+        "aurc": 0.01884,
+        "distinct": 2,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.05556,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.11111,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.14815,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 0.2037,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 0.25926,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 0.31481,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 0.35185,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 0.40741,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 0.46296,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 0.51852,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 0.55556,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 0.61111,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 0.66667,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 0.72222,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 0.75926,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 0.81481,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 0.87037,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 0.92593,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 0.96296,
+            "risk": 0.01852,
+            "dice": 0.95237
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 2.0,
+            "risk": 0.03636,
+            "dice": 0.95037
+          }
+        }
+      },
+      "ambiguity": {
+        "auc": 1.0,
+        "delta": -0.07547,
+        "aurc": 0.001,
+        "distinct": 53,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96842
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96336
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95986
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9614
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95954
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95988
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9605
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96066
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96039
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96087
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96044
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95973
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95804
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95796
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95809
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95794
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9572
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95676
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95671
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 2.0,
+            "risk": 0.03636,
+            "dice": 0.95037
+          }
+        }
+      },
+      "sharpness": {
+        "auc": 1.0,
+        "delta": -0.07547,
+        "aurc": 0.001,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96313
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96186
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96395
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96022
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95974
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96078
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96084
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96093
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96079
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95846
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95892
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95797
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95782
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95642
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95676
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95682
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95686
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95716
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95701
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 2.0,
+            "risk": 0.03636,
+            "dice": 0.95037
+          }
+        }
+      },
+      "native": {
+        "auc": 0.99057,
+        "delta": -0.06604,
+        "aurc": 0.00134,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96548
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96088
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96213
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95926
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96032
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96161
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9614
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96148
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9607
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9607
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96014
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.9596
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95979
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95996
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.96012
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95985
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95977
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95822
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.95779
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 2.0,
+            "risk": 0.03636,
+            "dice": 0.95037
+          }
+        }
+      }
+    }
+  },
+  "medsam": {
+    "n": 55,
+    "failures": 34,
+    "cutoff": 0.9,
+    "methods": {
+      "gate": {
+        "auc": 0.86134,
+        "delta": 0.0,
+        "aurc": 0.33318,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91878
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91725
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91699
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 1.0,
+            "risk": 0.09091,
+            "dice": 0.91338
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 3.0,
+            "risk": 0.21429,
+            "dice": 0.91079
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 3.0,
+            "risk": 0.17647,
+            "dice": 0.91118
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 3.0,
+            "risk": 0.15789,
+            "dice": 0.91059
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 6.0,
+            "risk": 0.27273,
+            "dice": 0.89933
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 9.0,
+            "risk": 0.36,
+            "dice": 0.89792
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 12.0,
+            "risk": 0.42857,
+            "dice": 0.89619
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 12.0,
+            "risk": 0.4,
+            "dice": 0.89698
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 13.0,
+            "risk": 0.39394,
+            "dice": 0.89733
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 16.0,
+            "risk": 0.44444,
+            "dice": 0.89599
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 19.0,
+            "risk": 0.48718,
+            "dice": 0.89536
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 21.0,
+            "risk": 0.5122,
+            "dice": 0.89459
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 24.0,
+            "risk": 0.54545,
+            "dice": 0.89369
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 27.0,
+            "risk": 0.57447,
+            "dice": 0.88762
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 30.0,
+            "risk": 0.6,
+            "dice": 0.88768
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 32.0,
+            "risk": 0.61538,
+            "dice": 0.88507
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 34.0,
+            "risk": 0.61818,
+            "dice": 0.88384
+          }
+        }
+      },
+      "compactness": {
+        "auc": 0.88375,
+        "delta": -0.02241,
+        "aurc": 0.33035,
+        "distinct": 53,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91516
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91236
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91478
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 2.0,
+            "risk": 0.18182,
+            "dice": 0.91063
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 3.0,
+            "risk": 0.21429,
+            "dice": 0.91086
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 3.0,
+            "risk": 0.17647,
+            "dice": 0.91204
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 3.0,
+            "risk": 0.15789,
+            "dice": 0.91113
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 5.0,
+            "risk": 0.22727,
+            "dice": 0.90711
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 8.0,
+            "risk": 0.32,
+            "dice": 0.90498
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 10.0,
+            "risk": 0.35714,
+            "dice": 0.90365
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 12.0,
+            "risk": 0.4,
+            "dice": 0.8973
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 14.0,
+            "risk": 0.42424,
+            "dice": 0.89713
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 16.0,
+            "risk": 0.44444,
+            "dice": 0.89666
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 18.0,
+            "risk": 0.46154,
+            "dice": 0.89611
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 20.0,
+            "risk": 0.4878,
+            "dice": 0.8954
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 23.0,
+            "risk": 0.52273,
+            "dice": 0.89455
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 26.0,
+            "risk": 0.55319,
+            "dice": 0.89323
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 29.0,
+            "risk": 0.58,
+            "dice": 0.89277
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 31.0,
+            "risk": 0.59615,
+            "dice": 0.89131
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 34.0,
+            "risk": 0.61818,
+            "dice": 0.88384
+          }
+        }
+      },
+      "entropy": {
+        "auc": 0.54622,
+        "delta": 0.31512,
+        "aurc": 0.50923,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91971
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 1.0,
+            "risk": 0.16667,
+            "dice": 0.91229
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 1.0,
+            "risk": 0.125,
+            "dice": 0.91272
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 4.0,
+            "risk": 0.36364,
+            "dice": 0.90418
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 7.0,
+            "risk": 0.5,
+            "dice": 0.8992
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 10.0,
+            "risk": 0.58824,
+            "dice": 0.89613
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 11.0,
+            "risk": 0.57895,
+            "dice": 0.89761
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 13.0,
+            "risk": 0.59091,
+            "dice": 0.8966
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 16.0,
+            "risk": 0.64,
+            "dice": 0.8952
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 18.0,
+            "risk": 0.64286,
+            "dice": 0.89351
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 19.0,
+            "risk": 0.63333,
+            "dice": 0.89403
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 21.0,
+            "risk": 0.63636,
+            "dice": 0.89416
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 23.0,
+            "risk": 0.63889,
+            "dice": 0.89433
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 25.0,
+            "risk": 0.64103,
+            "dice": 0.89429
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 25.0,
+            "risk": 0.60976,
+            "dice": 0.8955
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 27.0,
+            "risk": 0.61364,
+            "dice": 0.89214
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 28.0,
+            "risk": 0.59574,
+            "dice": 0.88777
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 31.0,
+            "risk": 0.62,
+            "dice": 0.88465
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 32.0,
+            "risk": 0.61538,
+            "dice": 0.88398
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 34.0,
+            "risk": 0.61818,
+            "dice": 0.88384
+          }
+        }
+      },
+      "mean_prob": {
+        "auc": 0.52941,
+        "delta": 0.33193,
+        "aurc": 0.57001,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 1.0,
+            "risk": 0.33333,
+            "dice": 0.9039
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 3.0,
+            "risk": 0.5,
+            "dice": 0.90167
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 4.0,
+            "risk": 0.5,
+            "dice": 0.89933
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 5.0,
+            "risk": 0.45455,
+            "dice": 0.90206
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 8.0,
+            "risk": 0.57143,
+            "dice": 0.89837
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 10.0,
+            "risk": 0.58824,
+            "dice": 0.8982
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 11.0,
+            "risk": 0.57895,
+            "dice": 0.89773
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 13.0,
+            "risk": 0.59091,
+            "dice": 0.89685
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 16.0,
+            "risk": 0.64,
+            "dice": 0.89523
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 19.0,
+            "risk": 0.67857,
+            "dice": 0.89248
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 21.0,
+            "risk": 0.7,
+            "dice": 0.89223
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 22.0,
+            "risk": 0.66667,
+            "dice": 0.89323
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 23.0,
+            "risk": 0.63889,
+            "dice": 0.89402
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 24.0,
+            "risk": 0.61538,
+            "dice": 0.8951
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 25.0,
+            "risk": 0.60976,
+            "dice": 0.89539
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 26.0,
+            "risk": 0.59091,
+            "dice": 0.89586
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 27.0,
+            "risk": 0.57447,
+            "dice": 0.89636
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 29.0,
+            "risk": 0.58,
+            "dice": 0.89157
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 31.0,
+            "risk": 0.59615,
+            "dice": 0.88816
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 34.0,
+            "risk": 0.61818,
+            "dice": 0.88384
+          }
+        }
+      },
+      "max_prob": {
+        "auc": 0.44818,
+        "delta": 0.41316,
+        "aurc": 0.58546,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91971
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 2.0,
+            "risk": 0.33333,
+            "dice": 0.88447
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 4.0,
+            "risk": 0.5,
+            "dice": 0.88425
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 7.0,
+            "risk": 0.63636,
+            "dice": 0.88311
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 10.0,
+            "risk": 0.71429,
+            "dice": 0.88322
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 11.0,
+            "risk": 0.64706,
+            "dice": 0.88595
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 13.0,
+            "risk": 0.68421,
+            "dice": 0.88667
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 13.0,
+            "risk": 0.59091,
+            "dice": 0.8914
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 15.0,
+            "risk": 0.6,
+            "dice": 0.89106
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 18.0,
+            "risk": 0.64286,
+            "dice": 0.89085
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 19.0,
+            "risk": 0.63333,
+            "dice": 0.89072
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 22.0,
+            "risk": 0.66667,
+            "dice": 0.88287
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 24.0,
+            "risk": 0.66667,
+            "dice": 0.87987
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 26.0,
+            "risk": 0.66667,
+            "dice": 0.88092
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 27.0,
+            "risk": 0.65854,
+            "dice": 0.88209
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 30.0,
+            "risk": 0.68182,
+            "dice": 0.88032
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 31.0,
+            "risk": 0.65957,
+            "dice": 0.88132
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 32.0,
+            "risk": 0.64,
+            "dice": 0.8829
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 33.0,
+            "risk": 0.63462,
+            "dice": 0.88349
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 34.0,
+            "risk": 0.61818,
+            "dice": 0.88384
+          }
+        }
+      },
+      "lcc_ratio": {
+        "auc": 0.76891,
+        "delta": 0.09243,
+        "aurc": 0.46461,
+        "distinct": 38,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 1.33333,
+            "risk": 0.44444,
+            "dice": 0.90453
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 2.66667,
+            "risk": 0.44444,
+            "dice": 0.90453
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 3.55556,
+            "risk": 0.44444,
+            "dice": 0.90453
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 4.0,
+            "risk": 0.36364,
+            "dice": 0.90606
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 6.0,
+            "risk": 0.42857,
+            "dice": 0.90236
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 8.0,
+            "risk": 0.47059,
+            "dice": 0.90038
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 8.33333,
+            "risk": 0.4386,
+            "dice": 0.90056
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 9.0,
+            "risk": 0.40909,
+            "dice": 0.90124
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 10.0,
+            "risk": 0.4,
+            "dice": 0.9016
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 10.0,
+            "risk": 0.35714,
+            "dice": 0.90361
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 12.0,
+            "risk": 0.4,
+            "dice": 0.90031
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 14.0,
+            "risk": 0.42424,
+            "dice": 0.89839
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 16.0,
+            "risk": 0.44444,
+            "dice": 0.89383
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 19.0,
+            "risk": 0.48718,
+            "dice": 0.89319
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 21.0,
+            "risk": 0.5122,
+            "dice": 0.89227
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 24.0,
+            "risk": 0.54545,
+            "dice": 0.88664
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 26.0,
+            "risk": 0.55319,
+            "dice": 0.88673
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 29.0,
+            "risk": 0.58,
+            "dice": 0.88622
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 31.0,
+            "risk": 0.59615,
+            "dice": 0.88614
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 34.0,
+            "risk": 0.61818,
+            "dice": 0.88384
+          }
+        }
+      },
+      "ambiguity": {
+        "auc": 0.58403,
+        "delta": 0.27731,
+        "aurc": 0.49345,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91971
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 1.0,
+            "risk": 0.16667,
+            "dice": 0.91229
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 1.0,
+            "risk": 0.125,
+            "dice": 0.91272
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 4.0,
+            "risk": 0.36364,
+            "dice": 0.90373
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 7.0,
+            "risk": 0.5,
+            "dice": 0.8992
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 9.0,
+            "risk": 0.52941,
+            "dice": 0.89841
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 10.0,
+            "risk": 0.52632,
+            "dice": 0.89875
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 13.0,
+            "risk": 0.59091,
+            "dice": 0.89796
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 16.0,
+            "risk": 0.64,
+            "dice": 0.89494
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 18.0,
+            "risk": 0.64286,
+            "dice": 0.89441
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 19.0,
+            "risk": 0.63333,
+            "dice": 0.89458
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 19.0,
+            "risk": 0.57576,
+            "dice": 0.89633
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 21.0,
+            "risk": 0.58333,
+            "dice": 0.89576
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 24.0,
+            "risk": 0.61538,
+            "dice": 0.89524
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 25.0,
+            "risk": 0.60976,
+            "dice": 0.8955
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 26.0,
+            "risk": 0.59091,
+            "dice": 0.89586
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 28.0,
+            "risk": 0.59574,
+            "dice": 0.88777
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 30.0,
+            "risk": 0.6,
+            "dice": 0.88497
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 32.0,
+            "risk": 0.61538,
+            "dice": 0.8852
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 34.0,
+            "risk": 0.61818,
+            "dice": 0.88384
+          }
+        }
+      },
+      "sharpness": {
+        "auc": 0.61765,
+        "delta": 0.24369,
+        "aurc": 0.47952,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 1.0,
+            "risk": 0.33333,
+            "dice": 0.85831
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 2.0,
+            "risk": 0.33333,
+            "dice": 0.87969
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 2.0,
+            "risk": 0.25,
+            "dice": 0.88822
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 2.0,
+            "risk": 0.18182,
+            "dice": 0.89726
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 5.0,
+            "risk": 0.35714,
+            "dice": 0.8935
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 7.0,
+            "risk": 0.41176,
+            "dice": 0.89365
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 7.0,
+            "risk": 0.36842,
+            "dice": 0.89493
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 10.0,
+            "risk": 0.45455,
+            "dice": 0.89334
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 12.0,
+            "risk": 0.48,
+            "dice": 0.89387
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 14.0,
+            "risk": 0.5,
+            "dice": 0.8941
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 16.0,
+            "risk": 0.53333,
+            "dice": 0.89143
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 19.0,
+            "risk": 0.57576,
+            "dice": 0.89097
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 22.0,
+            "risk": 0.61111,
+            "dice": 0.88984
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 25.0,
+            "risk": 0.64103,
+            "dice": 0.88599
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 26.0,
+            "risk": 0.63415,
+            "dice": 0.88573
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 28.0,
+            "risk": 0.63636,
+            "dice": 0.88625
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 30.0,
+            "risk": 0.6383,
+            "dice": 0.88676
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 33.0,
+            "risk": 0.66,
+            "dice": 0.88629
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 34.0,
+            "risk": 0.65385,
+            "dice": 0.88223
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 34.0,
+            "risk": 0.61818,
+            "dice": 0.88384
+          }
+        }
+      },
+      "native": {
+        "auc": 0.69048,
+        "delta": 0.17086,
+        "aurc": 0.42263,
+        "distinct": 54,
+        "points": {
+          "5": {
+            "kept": 3,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91343
+          },
+          "10": {
+            "kept": 6,
+            "expected_failures": 0.0,
+            "risk": 0.0,
+            "dice": 0.91712
+          },
+          "15": {
+            "kept": 8,
+            "expected_failures": 1.0,
+            "risk": 0.125,
+            "dice": 0.9128
+          },
+          "20": {
+            "kept": 11,
+            "expected_failures": 3.0,
+            "risk": 0.27273,
+            "dice": 0.90673
+          },
+          "25": {
+            "kept": 14,
+            "expected_failures": 5.0,
+            "risk": 0.35714,
+            "dice": 0.90315
+          },
+          "30": {
+            "kept": 17,
+            "expected_failures": 6.0,
+            "risk": 0.35294,
+            "dice": 0.90288
+          },
+          "35": {
+            "kept": 19,
+            "expected_failures": 7.0,
+            "risk": 0.36842,
+            "dice": 0.90329
+          },
+          "40": {
+            "kept": 22,
+            "expected_failures": 9.0,
+            "risk": 0.40909,
+            "dice": 0.90196
+          },
+          "45": {
+            "kept": 25,
+            "expected_failures": 10.0,
+            "risk": 0.4,
+            "dice": 0.90252
+          },
+          "50": {
+            "kept": 28,
+            "expected_failures": 13.0,
+            "risk": 0.46429,
+            "dice": 0.90025
+          },
+          "55": {
+            "kept": 30,
+            "expected_failures": 15.0,
+            "risk": 0.5,
+            "dice": 0.89857
+          },
+          "60": {
+            "kept": 33,
+            "expected_failures": 18.0,
+            "risk": 0.54545,
+            "dice": 0.89738
+          },
+          "65": {
+            "kept": 36,
+            "expected_failures": 21.0,
+            "risk": 0.58333,
+            "dice": 0.8958
+          },
+          "70": {
+            "kept": 39,
+            "expected_failures": 24.0,
+            "risk": 0.61538,
+            "dice": 0.89503
+          },
+          "75": {
+            "kept": 41,
+            "expected_failures": 25.0,
+            "risk": 0.60976,
+            "dice": 0.89535
+          },
+          "80": {
+            "kept": 44,
+            "expected_failures": 28.0,
+            "risk": 0.63636,
+            "dice": 0.8947
+          },
+          "85": {
+            "kept": 47,
+            "expected_failures": 29.0,
+            "risk": 0.61702,
+            "dice": 0.89451
+          },
+          "90": {
+            "kept": 50,
+            "expected_failures": 30.0,
+            "risk": 0.6,
+            "dice": 0.89454
+          },
+          "95": {
+            "kept": 52,
+            "expected_failures": 31.0,
+            "risk": 0.59615,
+            "dice": 0.89019
+          },
+          "100": {
+            "kept": 55,
+            "expected_failures": 34.0,
+            "risk": 0.61818,
+            "dice": 0.88384
+          }
+        }
+      }
+    }
+  }
+}

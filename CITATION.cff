@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use USGLumis in your research."
+title: "USGLumis: Quality estimation and risk-aware gating for ultrasound segmentation masks"
+abstract: >-
+  A Python library for estimating mask Dice from segmentation probabilities
+  and final masks, using grouped local calibration and optional risk targets.
+keywords:
+  - ultrasound
+  - segmentation
+  - quality assessment
+  - selective prediction
+type: software
+authors:
+  - family-names: He
+    given-names: Jiaxu
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/Hyacinth006/USGLumis"

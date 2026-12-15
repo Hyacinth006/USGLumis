@@ -1,0 +1,2071 @@
+{
+  "head": {
+    "FP": {
+      "frozen_unique": {
+        "n": 849,
+        "groups": 458,
+        "bad": 363,
+        "hard_rejects": 0,
+        "rho": 0.89904,
+        "score_mae": 0.0417,
+        "failure_auc": 0.93571,
+        "tiers": {
+          "reject": {
+            "n": 94,
+            "below": 93,
+            "mean_dice": 0.57544
+          },
+          "review": {
+            "n": 580,
+            "below": 268,
+            "mean_dice": 0.84307
+          },
+          "accept": {
+            "n": 175,
+            "below": 2,
+            "mean_dice": 0.93331
+          }
+        },
+        "off": {
+          "kept": 849,
+          "blocked_bad": 0,
+          "blocked_good": 0,
+          "kept_bad": 363,
+          "mean_dice": 0.83204,
+          "median_dice": 0.86644,
+          "mean_ape_pct": 6.31588,
+          "median_ape_pct": 3.86071,
+          "mm_n": 849,
+          "mae_mm": 14.90215
+        },
+        "A": {
+          "kept": 755,
+          "blocked_bad": 93,
+          "blocked_good": 1,
+          "kept_bad": 270,
+          "mean_dice": 0.86398,
+          "median_dice": 0.87724,
+          "mean_ape_pct": 4.78883,
+          "median_ape_pct": 3.52134,
+          "mm_n": 755,
+          "mae_mm": 10.95516
+        },
+        "B": {
+          "kept": 175,
+          "blocked_bad": 361,
+          "blocked_good": 313,
+          "kept_bad": 2,
+          "mean_dice": 0.93331,
+          "median_dice": 0.93734,
+          "mean_ape_pct": 3.38984,
+          "median_ape_pct": 3.01158,
+          "mm_n": 175,
+          "mae_mm": 6.67202
+        }
+      },
+      "frozen_nonrepeated": {
+        "n": 820,
+        "groups": 450,
+        "bad": 349,
+        "hard_rejects": 0,
+        "rho": 0.89978,
+        "score_mae": 0.04186,
+        "failure_auc": 0.93748,
+        "tiers": {
+          "reject": {
+            "n": 91,
+            "below": 90,
+            "mean_dice": 0.57249
+          },
+          "review": {
+            "n": 562,
+            "below": 257,
+            "mean_dice": 0.8433
+          },
+          "accept": {
+            "n": 167,
+            "below": 2,
+            "mean_dice": 0.93328
+          }
+        },
+        "off": {
+          "kept": 820,
+          "blocked_bad": 0,
+          "blocked_good": 0,
+          "kept_bad": 349,
+          "mean_dice": 0.83157,
+          "median_dice": 0.86646,
+          "mean_ape_pct": 6.3522,
+          "median_ape_pct": 3.8441,
+          "mm_n": 820,
+          "mae_mm": 14.98012
+        },
+        "A": {
+          "kept": 729,
+          "blocked_bad": 90,
+          "blocked_good": 1,
+          "kept_bad": 259,
+          "mean_dice": 0.86391,
+          "median_dice": 0.87724,
+          "mean_ape_pct": 4.80969,
+          "median_ape_pct": 3.48874,
+          "mm_n": 729,
+          "mae_mm": 11.02169
+        },
+        "B": {
+          "kept": 167,
+          "blocked_bad": 347,
+          "blocked_good": 306,
+          "kept_bad": 2,
+          "mean_dice": 0.93328,
+          "median_dice": 0.93603,
+          "mean_ape_pct": 3.4045,
+          "median_ape_pct": 2.89243,
+          "mm_n": 167,
+          "mae_mm": 6.6927
+        }
+      },
+      "frozen": {
+        "n": 880,
+        "groups": 460,
+        "bad": 378,
+        "hard_rejects": 0,
+        "rho": 0.89857,
+        "score_mae": 0.04168,
+        "failure_auc": 0.93444,
+        "tiers": {
+          "reject": {
+            "n": 97,
+            "below": 96,
+            "mean_dice": 0.57821
+          },
+          "review": {
+            "n": 599,
+            "below": 280,
+            "mean_dice": 0.84245
+          },
+          "accept": {
+            "n": 184,
+            "below": 2,
+            "mean_dice": 0.93314
+          }
+        },
+        "clusters": 458,
+        "failure_auc_ci": [
+          0.91757,
+          0.95092
+        ],
+        "off": {
+          "kept": 880,
+          "blocked_bad": 0,
+          "blocked_good": 0,
+          "kept_bad": 378,
+          "mean_dice": 0.83228,
+          "median_dice": 0.86636,
+          "mean_ape_pct": 6.28406,
+          "median_ape_pct": 3.89701,
+          "mm_n": 880,
+          "mae_mm": 14.84532
+        },
+        "A": {
+          "kept": 783,
+          "blocked_bad": 96,
+          "blocked_good": 1,
+          "kept_bad": 282,
+          "mean_dice": 0.86376,
+          "median_dice": 0.87724,
+          "mean_ape_pct": 4.77559,
+          "median_ape_pct": 3.56198,
+          "mm_n": 783,
+          "mae_mm": 10.92108,
+          "delta_ape_ci": [
+            -2.04426,
+            -1.00102
+          ],
+          "delta_dice_ci": [
+            0.02242,
+            0.04063
+          ]
+        },
+        "B": {
+          "kept": 184,
+          "blocked_bad": 376,
+          "blocked_good": 320,
+          "kept_bad": 2,
+          "mean_dice": 0.93314,
+          "median_dice": 0.93774,
+          "mean_ape_pct": 3.37613,
+          "median_ape_pct": 3.08296,
+          "mm_n": 184,
+          "mae_mm": 6.67526,
+          "delta_ape_ci": [
+            -3.63775,
+            -2.20915
+          ],
+          "delta_dice_ci": [
+            0.08916,
+            0.11269
+          ]
+        }
+      },
+      "recalibrated": {
+        "n": 880,
+        "groups": 460,
+        "bad": 378,
+        "hard_rejects": 0,
+        "rho": 0.89096,
+        "score_mae": 0.04169,
+        "failure_auc": 0.92945,
+        "tiers": {
+          "reject": {
+            "n": 31,
+            "below": 31,
+            "mean_dice": 0.4278
+          },
+          "review": {
+            "n": 182,
+            "below": 169,
+            "mean_dice": 0.72356
+          },
+          "accept": {
+            "n": 667,
+            "below": 178,
+            "mean_dice": 0.88075
+          }
+        },
+        "clusters": 458,
+        "failure_auc_ci": [
+          0.91182,
+          0.94601
+        ],
+        "off": {
+          "kept": 880,
+          "blocked_bad": 0,
+          "blocked_good": 0,
+          "kept_bad": 378,
+          "mean_dice": 0.83228,
+          "median_dice": 0.86636,
+          "mean_ape_pct": 6.28406,
+          "median_ape_pct": 3.89701,
+          "mm_n": 880,
+          "mae_mm": 14.84532
+        },
+        "A": {
+          "kept": 849,
+          "blocked_bad": 31,
+          "blocked_good": 0,
+          "kept_bad": 347,
+          "mean_dice": 0.84705,
+          "median_dice": 0.86876,
+          "mean_ape_pct": 5.52228,
+          "median_ape_pct": 3.8034,
+          "mm_n": 849,
+          "mae_mm": 12.95154,
+          "delta_ape_ci": [
+            -1.17695,
+            -0.38923
+          ],
+          "delta_dice_ci": [
+            0.00837,
+            0.02162
+          ]
+        },
+        "B": {
+          "kept": 667,
+          "blocked_bad": 200,
+          "blocked_good": 13,
+          "kept_bad": 178,
+          "mean_dice": 0.88075,
+          "median_dice": 0.89066,
+          "mean_ape_pct": 4.38251,
+          "median_ape_pct": 3.42051,
+          "mm_n": 667,
+          "mae_mm": 9.95782,
+          "delta_ape_ci": [
+            -2.47263,
+            -1.34896
+          ],
+          "delta_dice_ci": [
+            0.03828,
+            0.05927
+          ]
+        }
+      },
+      "train_n": 757,
+      "calibration_n": 756,
+      "calibration_groups": 448,
+      "calibration_thresholds": {
+        "reject_at": 0.568,
+        "pass_at": 0.767,
+        "rule": "p10 and p50 of grouped out-of-fold scores"
+      },
+      "excluded_groups": 0,
+      "shared_pixel_hashes": 1,
+      "test_distinct_pixel_hashes": 849,
+      "test_outside": 17,
+      "frozen_inbounds": {
+        "n": 863,
+        "groups": 460,
+        "bad": 366,
+        "hard_rejects": 0,
+        "rho": 0.89769,
+        "score_mae": 0.04142,
+        "failure_auc": 0.93421,
+        "tiers": {
+          "reject": {
+            "n": 95,
+            "below": 94,
+            "mean_dice": 0.57813
+          },
+          "review": {
+            "n": 586,
+            "below": 270,
+            "mean_dice": 0.84341
+          },
+          "accept": {
+            "n": 182,
+            "below": 2,
+            "mean_dice": 0.93308
+          }
+        },
+        "off": {
+          "kept": 863,
+          "blocked_bad": 0,
+          "blocked_good": 0,
+          "kept_bad": 366,
+          "mean_dice": 0.83312,
+          "median_dice": 0.86674,
+          "mean_ape_pct": 6.28047,
+          "median_ape_pct": 3.85493,
+          "mm_n": 863,
+          "mae_mm": 14.81324
+        },
+        "A": {
+          "kept": 768,
+          "blocked_bad": 94,
+          "blocked_good": 1,
+          "kept_bad": 272,
+          "mean_dice": 0.86466,
+          "median_dice": 0.87769,
+          "mean_ape_pct": 4.76626,
+          "median_ape_pct": 3.52361,
+          "mm_n": 768,
+          "mae_mm": 10.87445
+        },
+        "B": {
+          "kept": 182,
+          "blocked_bad": 364,
+          "blocked_good": 317,
+          "kept_bad": 2,
+          "mean_dice": 0.93308,
+          "median_dice": 0.93774,
+          "mean_ape_pct": 3.39518,
+          "median_ape_pct": 3.08296,
+          "mm_n": 182,
+          "mae_mm": 6.72084
+        }
+      },
+      "hard_rejects": 0,
+      "tiny_train_references": 3,
+      "recalibrated_without_tiny": {
+        "n": 880,
+        "groups": 460,
+        "bad": 378,
+        "hard_rejects": 0,
+        "rho": 0.89075,
+        "score_mae": 0.04111,
+        "failure_auc": 0.92927,
+        "tiers": {
+          "reject": {
+            "n": 31,
+            "below": 31,
+            "mean_dice": 0.4278
+          },
+          "review": {
+            "n": 182,
+            "below": 169,
+            "mean_dice": 0.72356
+          },
+          "accept": {
+            "n": 667,
+            "below": 178,
+            "mean_dice": 0.88075
+          }
+        },
+        "off": {
+          "kept": 880,
+          "blocked_bad": 0,
+          "blocked_good": 0,
+          "kept_bad": 378,
+          "mean_dice": 0.83228,
+          "median_dice": 0.86636,
+          "mean_ape_pct": 6.28406,
+          "median_ape_pct": 3.89701,
+          "mm_n": 880,
+          "mae_mm": 14.84532
+        },
+        "A": {
+          "kept": 849,
+          "blocked_bad": 31,
+          "blocked_good": 0,
+          "kept_bad": 347,
+          "mean_dice": 0.84705,
+          "median_dice": 0.86876,
+          "mean_ape_pct": 5.52228,
+          "median_ape_pct": 3.8034,
+          "mm_n": 849,
+          "mae_mm": 12.95154
+        },
+        "B": {
+          "kept": 667,
+          "blocked_bad": 200,
+          "blocked_good": 13,
+          "kept_bad": 178,
+          "mean_dice": 0.88075,
+          "median_dice": 0.89066,
+          "mean_ape_pct": 4.38251,
+          "median_ape_pct": 3.42051,
+          "mm_n": 667,
+          "mae_mm": 9.95782
+        }
+      },
+      "voluson_calibration_n": 398,
+      "voluson_calibration_groups": 218,
+      "voluson_calibration_thresholds": {
+        "reject_at": 0.747,
+        "pass_at": 0.846,
+        "rule": "p10 and p50 of grouped out-of-fold scores"
+      },
+      "recalibrated_voluson_only": {
+        "n": 880,
+        "groups": 460,
+        "bad": 378,
+        "hard_rejects": 0,
+        "rho": 0.88492,
+        "score_mae": 0.04093,
+        "failure_auc": 0.9267,
+        "tiers": {
+          "reject": {
+            "n": 93,
+            "below": 91,
+            "mean_dice": 0.57175
+          },
+          "review": {
+            "n": 329,
+            "below": 237,
+            "mean_dice": 0.80719
+          },
+          "accept": {
+            "n": 458,
+            "below": 50,
+            "mean_dice": 0.90321
+          }
+        },
+        "clusters": 458,
+        "failure_auc_ci": [
+          0.9087,
+          0.9434
+        ],
+        "off": {
+          "kept": 880,
+          "blocked_bad": 0,
+          "blocked_good": 0,
+          "kept_bad": 378,
+          "mean_dice": 0.83228,
+          "median_dice": 0.86636,
+          "mean_ape_pct": 6.28406,
+          "median_ape_pct": 3.89701,
+          "mm_n": 880,
+          "mae_mm": 14.84532
+        },
+        "A": {
+          "kept": 787,
+          "blocked_bad": 91,
+          "blocked_good": 2,
+          "kept_bad": 287,
+          "mean_dice": 0.86307,
+          "median_dice": 0.87579,
+          "mean_ape_pct": 4.77712,
+          "median_ape_pct": 3.56893,
+          "mm_n": 787,
+          "mae_mm": 10.97962,
+          "delta_ape_ci": [
+            -2.05478,
+            -0.99955
+          ],
+          "delta_dice_ci": [
+            0.02199,
+            0.03995
+          ]
+        },
+        "B": {
+          "kept": 458,
+          "blocked_bad": 328,
+          "blocked_good": 94,
+          "kept_bad": 50,
+          "mean_dice": 0.90321,
+          "median_dice": 0.91016,
+          "mean_ape_pct": 3.92796,
+          "median_ape_pct": 3.19719,
+          "mm_n": 458,
+          "mae_mm": 8.55671,
+          "delta_ape_ci": [
+            -2.99506,
+            -1.7585
+          ],
+          "delta_dice_ci": [
+            0.05988,
+            0.08219
+          ]
+        }
+      },
+      "train_only_frozen_by_family": {
+        "Aloka": {
+          "n": 358,
+          "groups": 230,
+          "bad": 326,
+          "hard_rejects": 0,
+          "rho": 0.90577,
+          "score_mae": 0.10678,
+          "failure_auc": 0.95562,
+          "tiers": {
+            "reject": {
+              "n": 169,
+              "below": 169,
+              "mean_dice": 0.52181
+            },
+            "review": {
+              "n": 187,
+              "below": 157,
+              "mean_dice": 0.76378
+            },
+            "accept": {
+              "n": 2,
+              "below": 0,
+              "mean_dice": 0.90056
+            }
+          },
+          "off": {
+            "kept": 358,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 326,
+            "mean_dice": 0.65032,
+            "median_dice": 0.68915,
+            "mean_ape_pct": 54.20181,
+            "median_ape_pct": 7.82571,
+            "mm_n": 358,
+            "mae_mm": 16.90524
+          },
+          "A": {
+            "kept": 189,
+            "blocked_bad": 169,
+            "blocked_good": 0,
+            "kept_bad": 157,
+            "mean_dice": 0.76523,
+            "median_dice": 0.77317,
+            "mean_ape_pct": 52.59321,
+            "median_ape_pct": 4.77327,
+            "mm_n": 189,
+            "mae_mm": 8.5467
+          },
+          "B": {
+            "kept": 2,
+            "blocked_bad": 326,
+            "blocked_good": 30,
+            "kept_bad": 0,
+            "mean_dice": 0.90056,
+            "median_dice": 0.90056,
+            "mean_ape_pct": 2.75981,
+            "median_ape_pct": 2.75981,
+            "mm_n": 2,
+            "mae_mm": 3.91118
+          }
+        },
+        "Voluson": {
+          "n": 399,
+          "groups": 219,
+          "bad": 163,
+          "hard_rejects": 0,
+          "rho": 0.89276,
+          "score_mae": 0.04065,
+          "failure_auc": 0.93478,
+          "tiers": {
+            "reject": {
+              "n": 47,
+              "below": 45,
+              "mean_dice": 0.60042
+            },
+            "review": {
+              "n": 267,
+              "below": 118,
+              "mean_dice": 0.84487
+            },
+            "accept": {
+              "n": 85,
+              "below": 0,
+              "mean_dice": 0.93996
+            }
+          },
+          "off": {
+            "kept": 399,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 163,
+            "mean_dice": 0.83633,
+            "median_dice": 0.86834,
+            "mean_ape_pct": 28.16364,
+            "median_ape_pct": 3.90699,
+            "mm_n": 397,
+            "mae_mm": 15.36073
+          },
+          "A": {
+            "kept": 352,
+            "blocked_bad": 45,
+            "blocked_good": 2,
+            "kept_bad": 118,
+            "mean_dice": 0.86783,
+            "median_dice": 0.87818,
+            "mean_ape_pct": 5.23243,
+            "median_ape_pct": 3.46649,
+            "mm_n": 352,
+            "mae_mm": 11.83023
+          },
+          "B": {
+            "kept": 85,
+            "blocked_bad": 163,
+            "blocked_good": 151,
+            "kept_bad": 0,
+            "mean_dice": 0.93996,
+            "median_dice": 0.94259,
+            "mean_ape_pct": 3.27541,
+            "median_ape_pct": 3.03321,
+            "mm_n": 85,
+            "mae_mm": 6.61348
+          }
+        }
+      }
+    },
+    "UCL": {
+      "frozen_unique": {
+        "n": 49,
+        "groups": 16,
+        "bad": 16,
+        "hard_rejects": 0,
+        "rho": 0.80449,
+        "score_mae": 0.04569,
+        "failure_auc": 0.90909,
+        "tiers": {
+          "reject": {
+            "n": 5,
+            "below": 5,
+            "mean_dice": 0.54089
+          },
+          "review": {
+            "n": 29,
+            "below": 11,
+            "mean_dice": 0.85897
+          },
+          "accept": {
+            "n": 15,
+            "below": 0,
+            "mean_dice": 0.92926
+          }
+        },
+        "off": {
+          "kept": 49,
+          "blocked_bad": 0,
+          "blocked_good": 0,
+          "kept_bad": 16,
+          "mean_dice": 0.84803,
+          "median_dice": 0.88339,
+          "mean_ape_pct": 5.47611,
+          "median_ape_pct": 2.81928,
+          "mm_n": 35,
+          "mae_mm": 13.51082
+        },
+        "A": {
+          "kept": 44,
+          "blocked_bad": 5,
+          "blocked_good": 0,
+          "kept_bad": 11,
+          "mean_dice": 0.88294,
+          "median_dice": 0.90093,
+          "mean_ape_pct": 4.45115,
+          "median_ape_pct": 2.48606,
+          "mm_n": 32,
+          "mae_mm": 12.81935
+        },
+        "B": {
+          "kept": 15,
+          "blocked_bad": 16,
+          "blocked_good": 18,
+          "kept_bad": 0,
+          "mean_dice": 0.92926,
+          "median_dice": 0.93838,
+          "mean_ape_pct": 2.58509,
+          "median_ape_pct": 2.27964,
+          "mm_n": 10,
+          "mae_mm": 7.8404
+        }
+      },
+      "frozen_nonrepeated": {
+        "n": 49,
+        "groups": 16,
+        "bad": 16,
+        "hard_rejects": 0,
+        "rho": 0.80449,
+        "score_mae": 0.04569,
+        "failure_auc": 0.90909,
+        "tiers": {
+          "reject": {
+            "n": 5,
+            "below": 5,
+            "mean_dice": 0.54089
+          },
+          "review": {
+            "n": 29,
+            "below": 11,
+            "mean_dice": 0.85897
+          },
+          "accept": {
+            "n": 15,
+            "below": 0,
+            "mean_dice": 0.92926
+          }
+        },
+        "off": {
+          "kept": 49,
+          "blocked_bad": 0,
+          "blocked_good": 0,
+          "kept_bad": 16,
+          "mean_dice": 0.84803,
+          "median_dice": 0.88339,
+          "mean_ape_pct": 5.47611,
+          "median_ape_pct": 2.81928,
+          "mm_n": 35,
+          "mae_mm": 13.51082
+        },
+        "A": {
+          "kept": 44,
+          "blocked_bad": 5,
+          "blocked_good": 0,
+          "kept_bad": 11,
+          "mean_dice": 0.88294,
+          "median_dice": 0.90093,
+          "mean_ape_pct": 4.45115,
+          "median_ape_pct": 2.48606,
+          "mm_n": 32,
+          "mae_mm": 12.81935
+        },
+        "B": {
+          "kept": 15,
+          "blocked_bad": 16,
+          "blocked_good": 18,
+          "kept_bad": 0,
+          "mean_dice": 0.92926,
+          "median_dice": 0.93838,
+          "mean_ape_pct": 2.58509,
+          "median_ape_pct": 2.27964,
+          "mm_n": 10,
+          "mae_mm": 7.8404
+        }
+      },
+      "frozen": {
+        "n": 49,
+        "groups": 16,
+        "bad": 16,
+        "hard_rejects": 0,
+        "rho": 0.80449,
+        "score_mae": 0.04569,
+        "failure_auc": 0.90909,
+        "tiers": {
+          "reject": {
+            "n": 5,
+            "below": 5,
+            "mean_dice": 0.54089
+          },
+          "review": {
+            "n": 29,
+            "below": 11,
+            "mean_dice": 0.85897
+          },
+          "accept": {
+            "n": 15,
+            "below": 0,
+            "mean_dice": 0.92926
+          }
+        },
+        "clusters": 16,
+        "failure_auc_ci": [
+          0.8,
+          0.98539
+        ],
+        "off": {
+          "kept": 49,
+          "blocked_bad": 0,
+          "blocked_good": 0,
+          "kept_bad": 16,
+          "mean_dice": 0.84803,
+          "median_dice": 0.88339,
+          "mean_ape_pct": 5.47611,
+          "median_ape_pct": 2.81928,
+          "mm_n": 35,
+          "mae_mm": 13.51082
+        },
+        "A": {
+          "kept": 44,
+          "blocked_bad": 5,
+          "blocked_good": 0,
+          "kept_bad": 11,
+          "mean_dice": 0.88294,
+          "median_dice": 0.90093,
+          "mean_ape_pct": 4.45115,
+          "median_ape_pct": 2.48606,
+          "mm_n": 32,
+          "mae_mm": 12.81935,
+          "delta_ape_ci": [
+            -3.88058,
+            -0.00588
+          ],
+          "delta_dice_ci": [
+            0.00839,
+            0.09638
+          ]
+        },
+        "B": {
+          "kept": 15,
+          "blocked_bad": 16,
+          "blocked_good": 18,
+          "kept_bad": 0,
+          "mean_dice": 0.92926,
+          "median_dice": 0.93838,
+          "mean_ape_pct": 2.58509,
+          "median_ape_pct": 2.27964,
+          "mm_n": 10,
+          "mae_mm": 7.8404,
+          "delta_ape_ci": [
+            -5.78268,
+            -0.91223
+          ],
+          "delta_dice_ci": [
+            0.03938,
+            0.1684
+          ]
+        }
+      },
+      "recalibrated": {
+        "n": 49,
+        "groups": 16,
+        "bad": 16,
+        "hard_rejects": 0,
+        "rho": 0.85173,
+        "score_mae": 0.04271,
+        "failure_auc": 0.9375,
+        "tiers": {
+          "reject": {
+            "n": 4,
+            "below": 4,
+            "mean_dice": 0.48936
+          },
+          "review": {
+            "n": 10,
+            "below": 7,
+            "mean_dice": 0.79744
+          },
+          "accept": {
+            "n": 35,
+            "below": 5,
+            "mean_dice": 0.90348
+          }
+        },
+        "clusters": 16,
+        "failure_auc_ci": [
+          0.84999,
+          1.0
+        ],
+        "off": {
+          "kept": 49,
+          "blocked_bad": 0,
+          "blocked_good": 0,
+          "kept_bad": 16,
+          "mean_dice": 0.84803,
+          "median_dice": 0.88339,
+          "mean_ape_pct": 5.47611,
+          "median_ape_pct": 2.81928,
+          "mm_n": 35,
+          "mae_mm": 13.51082
+        },
+        "A": {
+          "kept": 45,
+          "blocked_bad": 4,
+          "blocked_good": 0,
+          "kept_bad": 12,
+          "mean_dice": 0.87992,
+          "median_dice": 0.89683,
+          "mean_ape_pct": 4.41643,
+          "median_ape_pct": 2.53133,
+          "mm_n": 33,
+          "mae_mm": 12.69167,
+          "delta_ape_ci": [
+            -3.88058,
+            -0.01582
+          ],
+          "delta_dice_ci": [
+            0.00589,
+            0.09617
+          ]
+        },
+        "B": {
+          "kept": 35,
+          "blocked_bad": 11,
+          "blocked_good": 3,
+          "kept_bad": 5,
+          "mean_dice": 0.90348,
+          "median_dice": 0.91448,
+          "mean_ape_pct": 3.75244,
+          "median_ape_pct": 2.30853,
+          "mm_n": 23,
+          "mae_mm": 10.55269,
+          "delta_ape_ci": [
+            -3.86255,
+            -0.5923
+          ],
+          "delta_dice_ci": [
+            0.02255,
+            0.12209
+          ]
+        }
+      },
+      "train_n": 110,
+      "calibration_n": 101,
+      "calibration_groups": 31,
+      "calibration_thresholds": {
+        "reject_at": 0.738,
+        "pass_at": 0.82,
+        "rule": "p10 and p50 of grouped out-of-fold scores"
+      },
+      "excluded_groups": 7,
+      "shared_pixel_hashes": 0,
+      "test_distinct_pixel_hashes": 49,
+      "test_outside": 0,
+      "frozen_inbounds": {
+        "n": 49,
+        "groups": 16,
+        "bad": 16,
+        "hard_rejects": 0,
+        "rho": 0.80449,
+        "score_mae": 0.04569,
+        "failure_auc": 0.90909,
+        "tiers": {
+          "reject": {
+            "n": 5,
+            "below": 5,
+            "mean_dice": 0.54089
+          },
+          "review": {
+            "n": 29,
+            "below": 11,
+            "mean_dice": 0.85897
+          },
+          "accept": {
+            "n": 15,
+            "below": 0,
+            "mean_dice": 0.92926
+          }
+        },
+        "off": {
+          "kept": 49,
+          "blocked_bad": 0,
+          "blocked_good": 0,
+          "kept_bad": 16,
+          "mean_dice": 0.84803,
+          "median_dice": 0.88339,
+          "mean_ape_pct": 5.47611,
+          "median_ape_pct": 2.81928,
+          "mm_n": 35,
+          "mae_mm": 13.51082
+        },
+        "A": {
+          "kept": 44,
+          "blocked_bad": 5,
+          "blocked_good": 0,
+          "kept_bad": 11,
+          "mean_dice": 0.88294,
+          "median_dice": 0.90093,
+          "mean_ape_pct": 4.45115,
+          "median_ape_pct": 2.48606,
+          "mm_n": 32,
+          "mae_mm": 12.81935
+        },
+        "B": {
+          "kept": 15,
+          "blocked_bad": 16,
+          "blocked_good": 18,
+          "kept_bad": 0,
+          "mean_dice": 0.92926,
+          "median_dice": 0.93838,
+          "mean_ape_pct": 2.58509,
+          "median_ape_pct": 2.27964,
+          "mm_n": 10,
+          "mae_mm": 7.8404
+        }
+      },
+      "hard_rejects": 0,
+      "tiny_train_references": 0
+    },
+    "hc18_unique_hashes": 998,
+    "fit_unique_hashes": 998,
+    "cross_source_duplicate_count": 0
+  },
+  "hip": {
+    "hip": {
+      "n": 55,
+      "groups": 4,
+      "bad": 5,
+      "hard_rejects": 0,
+      "rho": 0.75692,
+      "score_mae": 0.0249,
+      "failure_auc": 0.876,
+      "tiers": {
+        "reject": {
+          "n": 4,
+          "below": 4,
+          "mean_dice": 0.78294
+        },
+        "review": {
+          "n": 16,
+          "below": 1,
+          "mean_dice": 0.94054
+        },
+        "accept": {
+          "n": 35,
+          "below": 0,
+          "mean_dice": 0.96355
+        }
+      },
+      "off": {
+        "kept": 55,
+        "blocked_bad": 0,
+        "blocked_good": 0,
+        "kept_bad": 5,
+        "mean_dice": 0.94372,
+        "median_dice": 0.95956
+      },
+      "A": {
+        "kept": 51,
+        "blocked_bad": 4,
+        "blocked_good": 0,
+        "kept_bad": 1,
+        "mean_dice": 0.95633,
+        "median_dice": 0.95986
+      },
+      "B": {
+        "kept": 35,
+        "blocked_bad": 5,
+        "blocked_good": 15,
+        "kept_bad": 0,
+        "mean_dice": 0.96355,
+        "median_dice": 0.96598
+      },
+      "folds": [
+        {
+          "n": 4,
+          "groups": 1,
+          "bad": 4,
+          "hard_rejects": 0,
+          "rho": 0.4,
+          "score_mae": 0.1356,
+          "failure_auc": null,
+          "tiers": {
+            "reject": {
+              "n": 4,
+              "below": 4,
+              "mean_dice": 0.78294
+            },
+            "review": {
+              "n": 0,
+              "below": 0,
+              "mean_dice": null
+            },
+            "accept": {
+              "n": 0,
+              "below": 0,
+              "mean_dice": null
+            }
+          },
+          "off": {
+            "kept": 4,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 4,
+            "mean_dice": 0.78294,
+            "median_dice": 0.76487
+          },
+          "A": {
+            "kept": 0,
+            "blocked_bad": 4,
+            "blocked_good": 0,
+            "kept_bad": 0,
+            "mean_dice": null,
+            "median_dice": null
+          },
+          "B": {
+            "kept": 0,
+            "blocked_bad": 4,
+            "blocked_good": 0,
+            "kept_bad": 0,
+            "mean_dice": null,
+            "median_dice": null
+          },
+          "thresholds": {
+            "reject_at": 0.95,
+            "pass_at": 0.957,
+            "rule": "p10 and p50 of grouped out-of-fold scores"
+          }
+        },
+        {
+          "n": 8,
+          "groups": 1,
+          "bad": 1,
+          "hard_rejects": 0,
+          "rho": 0.7619,
+          "score_mae": 0.01134,
+          "failure_auc": 1.0,
+          "tiers": {
+            "reject": {
+              "n": 0,
+              "below": 0,
+              "mean_dice": null
+            },
+            "review": {
+              "n": 2,
+              "below": 1,
+              "mean_dice": 0.90947
+            },
+            "accept": {
+              "n": 6,
+              "below": 0,
+              "mean_dice": 0.97304
+            }
+          },
+          "off": {
+            "kept": 8,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 1,
+            "mean_dice": 0.95715,
+            "median_dice": 0.97101
+          },
+          "A": {
+            "kept": 8,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 1,
+            "mean_dice": 0.95715,
+            "median_dice": 0.97101
+          },
+          "B": {
+            "kept": 6,
+            "blocked_bad": 1,
+            "blocked_good": 1,
+            "kept_bad": 0,
+            "mean_dice": 0.97304,
+            "median_dice": 0.9742
+          },
+          "thresholds": {
+            "reject_at": 0.902,
+            "pass_at": 0.952,
+            "rule": "p10 and p50 of grouped out-of-fold scores"
+          }
+        },
+        {
+          "n": 19,
+          "groups": 1,
+          "bad": 0,
+          "hard_rejects": 0,
+          "rho": 0.66462,
+          "score_mae": 0.01573,
+          "failure_auc": null,
+          "tiers": {
+            "reject": {
+              "n": 0,
+              "below": 0,
+              "mean_dice": null
+            },
+            "review": {
+              "n": 4,
+              "below": 0,
+              "mean_dice": 0.9306
+            },
+            "accept": {
+              "n": 15,
+              "below": 0,
+              "mean_dice": 0.96135
+            }
+          },
+          "off": {
+            "kept": 19,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 0,
+            "mean_dice": 0.95488,
+            "median_dice": 0.95986
+          },
+          "A": {
+            "kept": 19,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 0,
+            "mean_dice": 0.95488,
+            "median_dice": 0.95986
+          },
+          "B": {
+            "kept": 15,
+            "blocked_bad": 0,
+            "blocked_good": 4,
+            "kept_bad": 0,
+            "mean_dice": 0.96135,
+            "median_dice": 0.96384
+          },
+          "thresholds": {
+            "reject_at": 0.869,
+            "pass_at": 0.934,
+            "rule": "p10 and p50 of grouped out-of-fold scores"
+          }
+        },
+        {
+          "n": 24,
+          "groups": 1,
+          "bad": 0,
+          "hard_rejects": 0,
+          "rho": 0.65565,
+          "score_mae": 0.01822,
+          "failure_auc": null,
+          "tiers": {
+            "reject": {
+              "n": 0,
+              "below": 0,
+              "mean_dice": null
+            },
+            "review": {
+              "n": 10,
+              "below": 0,
+              "mean_dice": 0.95073
+            },
+            "accept": {
+              "n": 14,
+              "below": 0,
+              "mean_dice": 0.96183
+            }
+          },
+          "off": {
+            "kept": 24,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 0,
+            "mean_dice": 0.95721,
+            "median_dice": 0.95932
+          },
+          "A": {
+            "kept": 24,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 0,
+            "mean_dice": 0.95721,
+            "median_dice": 0.95932
+          },
+          "B": {
+            "kept": 14,
+            "blocked_bad": 0,
+            "blocked_good": 10,
+            "kept_bad": 0,
+            "mean_dice": 0.96183,
+            "median_dice": 0.9644
+          },
+          "thresholds": {
+            "reject_at": 0.884,
+            "pass_at": 0.939,
+            "rule": "p10 and p50 of grouped out-of-fold scores"
+          }
+        }
+      ]
+    },
+    "ultrasam": {
+      "n": 55,
+      "groups": 4,
+      "bad": 2,
+      "hard_rejects": 0,
+      "rho": 0.24846,
+      "score_mae": 0.02794,
+      "failure_auc": 0.92453,
+      "tiers": {
+        "reject": {
+          "n": 4,
+          "below": 2,
+          "mean_dice": 0.86634
+        },
+        "review": {
+          "n": 27,
+          "below": 0,
+          "mean_dice": 0.95412
+        },
+        "accept": {
+          "n": 24,
+          "below": 0,
+          "mean_dice": 0.96016
+        }
+      },
+      "sam_rho": 0.45734,
+      "sam_failure_auc": 0.99057,
+      "off": {
+        "kept": 55,
+        "blocked_bad": 0,
+        "blocked_good": 0,
+        "kept_bad": 2,
+        "mean_dice": 0.95037,
+        "median_dice": 0.95779
+      },
+      "A": {
+        "kept": 51,
+        "blocked_bad": 2,
+        "blocked_good": 2,
+        "kept_bad": 0,
+        "mean_dice": 0.95697,
+        "median_dice": 0.95975
+      },
+      "B": {
+        "kept": 24,
+        "blocked_bad": 2,
+        "blocked_good": 29,
+        "kept_bad": 0,
+        "mean_dice": 0.96016,
+        "median_dice": 0.96218
+      },
+      "folds": [
+        {
+          "n": 4,
+          "groups": 1,
+          "bad": 2,
+          "hard_rejects": 0,
+          "rho": 0.8,
+          "score_mae": 0.08691,
+          "failure_auc": 1.0,
+          "tiers": {
+            "reject": {
+              "n": 2,
+              "below": 2,
+              "mean_dice": 0.77923
+            },
+            "review": {
+              "n": 2,
+              "below": 0,
+              "mean_dice": 0.91914
+            },
+            "accept": {
+              "n": 0,
+              "below": 0,
+              "mean_dice": null
+            }
+          },
+          "sam_rho": 0.8,
+          "sam_failure_auc": 0.75,
+          "off": {
+            "kept": 4,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 2,
+            "mean_dice": 0.84918,
+            "median_dice": 0.8747
+          },
+          "A": {
+            "kept": 2,
+            "blocked_bad": 2,
+            "blocked_good": 0,
+            "kept_bad": 0,
+            "mean_dice": 0.91914,
+            "median_dice": 0.91914
+          },
+          "B": {
+            "kept": 0,
+            "blocked_bad": 2,
+            "blocked_good": 2,
+            "kept_bad": 0,
+            "mean_dice": null,
+            "median_dice": null
+          },
+          "thresholds": {
+            "reject_at": 0.952,
+            "pass_at": 0.959,
+            "rule": "p10 and p50 of grouped out-of-fold scores"
+          }
+        },
+        {
+          "n": 8,
+          "groups": 1,
+          "bad": 0,
+          "hard_rejects": 0,
+          "rho": 0.04762,
+          "score_mae": 0.0157,
+          "failure_auc": null,
+          "tiers": {
+            "reject": {
+              "n": 0,
+              "below": 0,
+              "mean_dice": null
+            },
+            "review": {
+              "n": 2,
+              "below": 0,
+              "mean_dice": 0.96416
+            },
+            "accept": {
+              "n": 6,
+              "below": 0,
+              "mean_dice": 0.96297
+            }
+          },
+          "sam_rho": 0.02381,
+          "sam_failure_auc": null,
+          "off": {
+            "kept": 8,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 0,
+            "mean_dice": 0.96327,
+            "median_dice": 0.96414
+          },
+          "A": {
+            "kept": 8,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 0,
+            "mean_dice": 0.96327,
+            "median_dice": 0.96414
+          },
+          "B": {
+            "kept": 6,
+            "blocked_bad": 0,
+            "blocked_good": 2,
+            "kept_bad": 0,
+            "mean_dice": 0.96297,
+            "median_dice": 0.96318
+          },
+          "thresholds": {
+            "reject_at": 0.915,
+            "pass_at": 0.942,
+            "rule": "p10 and p50 of grouped out-of-fold scores"
+          }
+        },
+        {
+          "n": 19,
+          "groups": 1,
+          "bad": 0,
+          "hard_rejects": 0,
+          "rho": 0.36962,
+          "score_mae": 0.02502,
+          "failure_auc": null,
+          "tiers": {
+            "reject": {
+              "n": 0,
+              "below": 0,
+              "mean_dice": null
+            },
+            "review": {
+              "n": 1,
+              "below": 0,
+              "mean_dice": 0.90523
+            },
+            "accept": {
+              "n": 18,
+              "below": 0,
+              "mean_dice": 0.95923
+            }
+          },
+          "sam_rho": 0.40299,
+          "sam_failure_auc": null,
+          "off": {
+            "kept": 19,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 0,
+            "mean_dice": 0.95638,
+            "median_dice": 0.95779
+          },
+          "A": {
+            "kept": 19,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 0,
+            "mean_dice": 0.95638,
+            "median_dice": 0.95779
+          },
+          "B": {
+            "kept": 18,
+            "blocked_bad": 0,
+            "blocked_good": 1,
+            "kept_bad": 0,
+            "mean_dice": 0.95923,
+            "median_dice": 0.96036
+          },
+          "thresholds": {
+            "reject_at": 0.925,
+            "pass_at": 0.952,
+            "rule": "p10 and p50 of grouped out-of-fold scores"
+          }
+        },
+        {
+          "n": 24,
+          "groups": 1,
+          "bad": 0,
+          "hard_rejects": 0,
+          "rho": 0.18,
+          "score_mae": 0.02451,
+          "failure_auc": null,
+          "tiers": {
+            "reject": {
+              "n": 2,
+              "below": 0,
+              "mean_dice": 0.95344
+            },
+            "review": {
+              "n": 22,
+              "below": 0,
+              "mean_dice": 0.95861
+            },
+            "accept": {
+              "n": 0,
+              "below": 0,
+              "mean_dice": null
+            }
+          },
+          "sam_rho": 0.27217,
+          "sam_failure_auc": null,
+          "off": {
+            "kept": 24,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 0,
+            "mean_dice": 0.95818,
+            "median_dice": 0.95708
+          },
+          "A": {
+            "kept": 22,
+            "blocked_bad": 0,
+            "blocked_good": 2,
+            "kept_bad": 0,
+            "mean_dice": 0.95861,
+            "median_dice": 0.95708
+          },
+          "B": {
+            "kept": 0,
+            "blocked_bad": 0,
+            "blocked_good": 24,
+            "kept_bad": 0,
+            "mean_dice": null,
+            "median_dice": null
+          },
+          "thresholds": {
+            "reject_at": 0.914,
+            "pass_at": 0.968,
+            "rule": "p10 and p50 of grouped out-of-fold scores"
+          }
+        }
+      ],
+      "upstream_only": {
+        "n": 55,
+        "groups": 4,
+        "bad": 2,
+        "hard_rejects": 0,
+        "rho": 0.36874,
+        "score_mae": 0.02456,
+        "failure_auc": 0.86792,
+        "tiers": {
+          "reject": {
+            "n": 4,
+            "below": 2,
+            "mean_dice": 0.84918
+          },
+          "review": {
+            "n": 16,
+            "below": 0,
+            "mean_dice": 0.95472
+          },
+          "accept": {
+            "n": 35,
+            "below": 0,
+            "mean_dice": 0.95995
+          }
+        },
+        "sam_rho": 0.45734,
+        "sam_failure_auc": 0.99057,
+        "off": {
+          "kept": 55,
+          "blocked_bad": 0,
+          "blocked_good": 0,
+          "kept_bad": 2,
+          "mean_dice": 0.95037,
+          "median_dice": 0.95779
+        },
+        "A": {
+          "kept": 51,
+          "blocked_bad": 2,
+          "blocked_good": 2,
+          "kept_bad": 0,
+          "mean_dice": 0.95831,
+          "median_dice": 0.96127
+        },
+        "B": {
+          "kept": 35,
+          "blocked_bad": 2,
+          "blocked_good": 18,
+          "kept_bad": 0,
+          "mean_dice": 0.95995,
+          "median_dice": 0.96144
+        }
+      },
+      "transferred": {
+        "n": 55,
+        "groups": 4,
+        "bad": 2,
+        "hard_rejects": 0,
+        "rho": 0.01237,
+        "score_mae": 0.10156,
+        "failure_auc": 0.38679,
+        "tiers": {
+          "reject": {
+            "n": 42,
+            "below": 2,
+            "mean_dice": 0.94744
+          },
+          "review": {
+            "n": 13,
+            "below": 0,
+            "mean_dice": 0.95986
+          },
+          "accept": {
+            "n": 0,
+            "below": 0,
+            "mean_dice": null
+          }
+        },
+        "sam_rho": 0.45734,
+        "sam_failure_auc": 0.99057,
+        "off": {
+          "kept": 55,
+          "blocked_bad": 0,
+          "blocked_good": 0,
+          "kept_bad": 2,
+          "mean_dice": 0.95037,
+          "median_dice": 0.95779
+        },
+        "A": {
+          "kept": 13,
+          "blocked_bad": 2,
+          "blocked_good": 40,
+          "kept_bad": 0,
+          "mean_dice": 0.95986,
+          "median_dice": 0.96298
+        },
+        "B": {
+          "kept": 0,
+          "blocked_bad": 2,
+          "blocked_good": 53,
+          "kept_bad": 0,
+          "mean_dice": null,
+          "median_dice": null
+        }
+      },
+      "upstream_good_final_bad": 0,
+      "upstream_bad_final_good": 3
+    },
+    "medsam": {
+      "n": 55,
+      "groups": 4,
+      "bad": 34,
+      "hard_rejects": 0,
+      "rho": 0.61189,
+      "score_mae": 0.027,
+      "failure_auc": 0.86134,
+      "tiers": {
+        "reject": {
+          "n": 5,
+          "below": 5,
+          "mean_dice": 0.79458
+        },
+        "review": {
+          "n": 16,
+          "below": 15,
+          "mean_dice": 0.87276
+        },
+        "accept": {
+          "n": 34,
+          "below": 14,
+          "mean_dice": 0.90219
+        }
+      },
+      "sam_rho": 0.40878,
+      "sam_failure_auc": 0.69048,
+      "off": {
+        "kept": 55,
+        "blocked_bad": 0,
+        "blocked_good": 0,
+        "kept_bad": 34,
+        "mean_dice": 0.88384,
+        "median_dice": 0.88969
+      },
+      "A": {
+        "kept": 50,
+        "blocked_bad": 5,
+        "blocked_good": 0,
+        "kept_bad": 29,
+        "mean_dice": 0.89277,
+        "median_dice": 0.89491
+      },
+      "B": {
+        "kept": 34,
+        "blocked_bad": 20,
+        "blocked_good": 1,
+        "kept_bad": 14,
+        "mean_dice": 0.90219,
+        "median_dice": 0.90498
+      },
+      "folds": [
+        {
+          "n": 4,
+          "groups": 1,
+          "bad": 4,
+          "hard_rejects": 0,
+          "rho": 0.4,
+          "score_mae": 0.11794,
+          "failure_auc": null,
+          "tiers": {
+            "reject": {
+              "n": 2,
+              "below": 2,
+              "mean_dice": 0.70204
+            },
+            "review": {
+              "n": 2,
+              "below": 2,
+              "mean_dice": 0.79928
+            },
+            "accept": {
+              "n": 0,
+              "below": 0,
+              "mean_dice": null
+            }
+          },
+          "sam_rho": 0.2,
+          "sam_failure_auc": null,
+          "off": {
+            "kept": 4,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 4,
+            "mean_dice": 0.75066,
+            "median_dice": 0.7495
+          },
+          "A": {
+            "kept": 2,
+            "blocked_bad": 2,
+            "blocked_good": 0,
+            "kept_bad": 2,
+            "mean_dice": 0.79928,
+            "median_dice": 0.79928
+          },
+          "B": {
+            "kept": 0,
+            "blocked_bad": 4,
+            "blocked_good": 0,
+            "kept_bad": 0,
+            "mean_dice": null,
+            "median_dice": null
+          },
+          "thresholds": {
+            "reject_at": 0.883,
+            "pass_at": 0.895,
+            "rule": "p10 and p50 of grouped out-of-fold scores"
+          }
+        },
+        {
+          "n": 8,
+          "groups": 1,
+          "bad": 2,
+          "hard_rejects": 0,
+          "rho": 0.85714,
+          "score_mae": 0.01799,
+          "failure_auc": 1.0,
+          "tiers": {
+            "reject": {
+              "n": 2,
+              "below": 2,
+              "mean_dice": 0.84082
+            },
+            "review": {
+              "n": 0,
+              "below": 0,
+              "mean_dice": null
+            },
+            "accept": {
+              "n": 6,
+              "below": 0,
+              "mean_dice": 0.91312
+            }
+          },
+          "sam_rho": 0.21429,
+          "sam_failure_auc": 0.66667,
+          "off": {
+            "kept": 8,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 2,
+            "mean_dice": 0.89504,
+            "median_dice": 0.90973
+          },
+          "A": {
+            "kept": 6,
+            "blocked_bad": 2,
+            "blocked_good": 0,
+            "kept_bad": 0,
+            "mean_dice": 0.91312,
+            "median_dice": 0.91081
+          },
+          "B": {
+            "kept": 6,
+            "blocked_bad": 2,
+            "blocked_good": 0,
+            "kept_bad": 0,
+            "mean_dice": 0.91312,
+            "median_dice": 0.91081
+          },
+          "thresholds": {
+            "reject_at": 0.832,
+            "pass_at": 0.872,
+            "rule": "p10 and p50 of grouped out-of-fold scores"
+          }
+        },
+        {
+          "n": 19,
+          "groups": 1,
+          "bad": 4,
+          "hard_rejects": 0,
+          "rho": 0.56804,
+          "score_mae": 0.02725,
+          "failure_auc": 0.78333,
+          "tiers": {
+            "reject": {
+              "n": 0,
+              "below": 0,
+              "mean_dice": null
+            },
+            "review": {
+              "n": 1,
+              "below": 0,
+              "mean_dice": 0.9061
+            },
+            "accept": {
+              "n": 18,
+              "below": 4,
+              "mean_dice": 0.90865
+            }
+          },
+          "sam_rho": 0.06234,
+          "sam_failure_auc": 0.48333,
+          "off": {
+            "kept": 19,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 4,
+            "mean_dice": 0.90852,
+            "median_dice": 0.90754
+          },
+          "A": {
+            "kept": 19,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 4,
+            "mean_dice": 0.90852,
+            "median_dice": 0.90754
+          },
+          "B": {
+            "kept": 18,
+            "blocked_bad": 0,
+            "blocked_good": 1,
+            "kept_bad": 4,
+            "mean_dice": 0.90865,
+            "median_dice": 0.9099
+          },
+          "thresholds": {
+            "reject_at": 0.816,
+            "pass_at": 0.842,
+            "rule": "p10 and p50 of grouped out-of-fold scores"
+          }
+        },
+        {
+          "n": 24,
+          "groups": 1,
+          "bad": 24,
+          "hard_rejects": 0,
+          "rho": 0.02348,
+          "score_mae": 0.01465,
+          "failure_auc": null,
+          "tiers": {
+            "reject": {
+              "n": 1,
+              "below": 1,
+              "mean_dice": 0.88716
+            },
+            "review": {
+              "n": 13,
+              "below": 13,
+              "mean_dice": 0.88149
+            },
+            "accept": {
+              "n": 10,
+              "below": 10,
+              "mean_dice": 0.884
+            }
+          },
+          "sam_rho": -0.20435,
+          "sam_failure_auc": null,
+          "off": {
+            "kept": 24,
+            "blocked_bad": 0,
+            "blocked_good": 0,
+            "kept_bad": 24,
+            "mean_dice": 0.88277,
+            "median_dice": 0.88311
+          },
+          "A": {
+            "kept": 23,
+            "blocked_bad": 1,
+            "blocked_good": 0,
+            "kept_bad": 23,
+            "mean_dice": 0.88258,
+            "median_dice": 0.88278
+          },
+          "B": {
+            "kept": 10,
+            "blocked_bad": 14,
+            "blocked_good": 0,
+            "kept_bad": 10,
+            "mean_dice": 0.884,
+            "median_dice": 0.88269
+          },
+          "thresholds": {
+            "reject_at": 0.845,
+            "pass_at": 0.876,
+            "rule": "p10 and p50 of grouped out-of-fold scores"
+          }
+        }
+      ],
+      "upstream_only": {
+        "n": 55,
+        "groups": 4,
+        "bad": 34,
+        "hard_rejects": 0,
+        "rho": 0.52964,
+        "score_mae": 0.06596,
+        "failure_auc": 0.78711,
+        "tiers": {
+          "reject": {
+            "n": 4,
+            "below": 4,
+            "mean_dice": 0.75066
+          },
+          "review": {
+            "n": 16,
+            "below": 13,
+            "mean_dice": 0.88336
+          },
+          "accept": {
+            "n": 35,
+            "below": 17,
+            "mean_dice": 0.89929
+          }
+        },
+        "sam_rho": 0.40878,
+        "sam_failure_auc": 0.69048,
+        "off": {
+          "kept": 55,
+          "blocked_bad": 0,
+          "blocked_good": 0,
+          "kept_bad": 34,
+          "mean_dice": 0.88384,
+          "median_dice": 0.88969
+        },
+        "A": {
+          "kept": 51,
+          "blocked_bad": 4,
+          "blocked_good": 0,
+          "kept_bad": 30,
+          "mean_dice": 0.89429,
+          "median_dice": 0.89407
+        },
+        "B": {
+          "kept": 35,
+          "blocked_bad": 17,
+          "blocked_good": 3,
+          "kept_bad": 17,
+          "mean_dice": 0.89929,
+          "median_dice": 0.90187
+        }
+      },
+      "transferred": {
+        "n": 55,
+        "groups": 4,
+        "bad": 34,
+        "hard_rejects": 0,
+        "rho": -0.22789,
+        "score_mae": 0.18556,
+        "failure_auc": 0.36134,
+        "tiers": {
+          "reject": {
+            "n": 55,
+            "below": 34,
+            "mean_dice": 0.88384
+          },
+          "review": {
+            "n": 0,
+            "below": 0,
+            "mean_dice": null
+          },
+          "accept": {
+            "n": 0,
+            "below": 0,
+            "mean_dice": null
+          }
+        },
+        "sam_rho": 0.40878,
+        "sam_failure_auc": 0.69048,
+        "off": {
+          "kept": 55,
+          "blocked_bad": 0,
+          "blocked_good": 0,
+          "kept_bad": 34,
+          "mean_dice": 0.88384,
+          "median_dice": 0.88969
+        },
+        "A": {
+          "kept": 0,
+          "blocked_bad": 34,
+          "blocked_good": 21,
+          "kept_bad": 0,
+          "mean_dice": null,
+          "median_dice": null
+        },
+        "B": {
+          "kept": 0,
+          "blocked_bad": 34,
+          "blocked_good": 21,
+          "kept_bad": 0,
+          "mean_dice": null,
+          "median_dice": null
+        }
+      },
+      "upstream_good_final_bad": 29,
+      "upstream_bad_final_good": 0
+    }
+  }
+}

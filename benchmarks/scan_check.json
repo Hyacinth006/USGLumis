@@ -1,0 +1,15 @@
+{
+  "task": "scan quality only, no mask labels",
+  "n": 51,
+  "scored_n": 51,
+  "counts": {
+    "standard": {
+      "reject": 26
+    },
+    "substandard": {
+      "reject": 25
+    }
+  },
+  "hard_rejects": 0,
+  "scan_auc": 0.69231
+}

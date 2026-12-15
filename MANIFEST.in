@@ -1,0 +1,6 @@
+include CITATION.cff
+include examples/*.py
+include tests/*.py
+include benchmarks/*.md benchmarks/*.py benchmarks/*.sha256
+include benchmarks/results.json benchmarks/risk_results.json benchmarks/comparison.json benchmarks/scan_check.json
+include benchmarks/tiers.png benchmarks/coverage.png benchmarks/baselines.png
