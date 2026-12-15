@@ -1,6 +1,16 @@
 # USGLumis
 
+[![CI](https://github.com/Hyacinth006/USGLumis/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/Hyacinth006/USGLumis/actions/workflows/test.yml)
+[![Latest release](https://img.shields.io/github/v/release/Hyacinth006/USGLumis?color=157a72)](https://github.com/Hyacinth006/USGLumis/releases/latest)
+[![Code license MIT](https://img.shields.io/badge/code_license-MIT-1674ac)](LICENSE)
+[![Data and weight licenses vary by source](https://img.shields.io/badge/data_%26_weights-source_specific-b6531c)](benchmarks/DATA_LICENSE.md)
+[![Python 3.9 or newer](https://img.shields.io/badge/python-3.9%2B-1674ac)](#quick-start)
+
 **Estimate the quality of ultrasound segmentation masks before using them for measurement.**
+
+![Simulated ultrasound with changing masks. USGLumis accepts a mask at estimated Dice 0.940, requests review at 0.563 and rejects at 0.385.](docs/gate.gif)
+
+*[Synthetic demo](docs/demo.py) · The mask and its confidence change together. USGLumis scores each prediction using thresholds fitted on simulated ellipses.*
 
 USGLumis takes a probability map and a final 2D mask. It estimates the Dice overlap with a reference mask and returns `accept`, `review` or `reject`. Fit the estimator once on labelled outputs from your own segmentation pipeline. New predictions need no reference mask.
 
