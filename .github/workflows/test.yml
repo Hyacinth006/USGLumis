@@ -24,6 +24,7 @@ jobs:
       - run: usglumis --help
       - run: python examples/synthetic.py
       - run: python examples/risk.py
+      - run: python examples/audit.py
   package:
     runs-on: ubuntu-24.04
     steps:

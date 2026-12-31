@@ -117,6 +117,48 @@ The default gate rejects scores below the 10th percentile of out-of-fold estimat
 
 The optional risk policy can defer every frame when evidence is insufficient. This happened at a 5% target on Fetal Planes. A separate 10% experiment retained 431 of 880 frames, with 34 below the proxy cutoff (7.89%). Automatic score selection underperformed the frozen score on both head datasets. Read the [assumptions and study results](benchmarks/RISK.md) before using these exploratory policies.
 
+## Audit the gate on held-out masks
+
+Use [the audit example](examples/audit.py) to see what a gate adds to an
+existing pipeline. Record a reference Dice for each mask and replay the same
+frames with the gate disabled to obtain `baseline_kept`.
+
+```python
+from usglumis import audit_gate
+
+report = audit_gate(
+    ["reject", "review", "accept", "reject"],
+    [0.40, 0.91, 0.94, 0.20],
+    baseline_kept=[True, True, True, False],
+    failure_below=0.85,
+)
+print(report["reject_only"]["bad_blocked"])  # 1
+print(report["accept_only"]["good_withheld"])  # 1
+```
+
+The last mask already failed a downstream check. Counting it again would
+double the apparent benefit. Keep the three sequences in the same frame order.
+Even baseline-excluded frames require a valid decision and observed reference
+Dice. Omit frames without masks from all aligned sequences and report their
+count separately. Never fill gaps with estimated scores or dummy values. Coverage uses eligible
+frames as its denominator. The failure fraction uses retained frames. Empty
+denominators return `None`. A Dice equal to the cutoff counts as good.
+
+Here is a replay of the [frozen head benchmarks](benchmarks/README.md) with
+all frames eligible and proxy Dice below 0.85 counted as failure.
+
+| Test set | Policy | Retained | Failures blocked | Good masks withheld |
+|---|---|---:|---:|---:|
+| FP | Reject only | 783/880 | 96/378 | 1/502 |
+| FP | Accept only | 184/880 | 376/378 | 320/502 |
+| UCL | Reject only | 44/49 | 5/16 | 0/33 |
+| UCL | Accept only | 15/49 | 16/16 | 18/33 |
+
+Reject-only retains review candidates. Accept-only withholds them. These
+frame counts describe selection, with no assumption about human corrections.
+To reproduce a row, pass the corresponding local `FP_Test.jsonl` or
+`UCL_Test.jsonl` cache path to `python examples/audit.py`.
+
 ## Tests
 
 ```sh
